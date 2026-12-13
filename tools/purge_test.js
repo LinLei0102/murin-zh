@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['No purge charges ready.','No purge charges ready','No breakthrough charges ready.','2/3 charges ready']) console.log((trString(s)||'MISS')+'  <=  '+s);

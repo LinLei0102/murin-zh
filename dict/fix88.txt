@@ -1,0 +1,5 @@
+No purge charges ready.||暂无清毒次数可用。
+No purge charges ready||暂无清毒次数可用
+purge charges||清毒次数
+Purge charges||清毒次数
+charge ready||次数可用

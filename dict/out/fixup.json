@@ -988,5 +988,10 @@
  "Rare pills": "稀有丹药",
  "Epic pills": "史诗丹药",
  "Legendary pills": "传说丹药",
- "Mythic pills": "神话丹药"
+ "Mythic pills": "神话丹药",
+ "No purge charges ready.": "暂无清毒次数可用。",
+ "No purge charges ready": "暂无清毒次数可用",
+ "purge charges": "清毒次数",
+ "Purge charges": "清毒次数",
+ "charge ready": "次数可用"
 }
