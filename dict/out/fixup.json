@@ -993,5 +993,11 @@
  "No purge charges ready": "暂无清毒次数可用",
  "purge charges": "清毒次数",
  "Purge charges": "清毒次数",
- "charge ready": "次数可用"
+ "charge ready": "次数可用",
+ "Sect": "门派",
+ "sect": "门派",
+ "SECT": "门派",
+ "Four were left on the stage and your name was one of them. In the tavern they already argue over who would have won the final.": "台上只剩四人，而你的名字就在其中。酒馆里已经在争，谁能拿下决赛。",
+ "Four were left on the stage and your name was one of them.": "台上只剩四人，而你的名字就在其中。",
+ "In the tavern they already argue over who would have won the final.": "酒馆里已经在争，谁能拿下决赛。"
 }
