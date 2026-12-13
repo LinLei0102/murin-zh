@@ -25,7 +25,9 @@
 
 **方式一（推荐）**：脚本猫商店一键安装 → <https://scriptcat.org/zh-CN/script-show-page/9615>
 
-**方式二**：手动粘贴完整脚本（见下）（油猴脚本）
+**方式二**：从 GitHub raw 安装 → <https://raw.githubusercontent.com/LinLei0102/murin-zh/main/murin-zh.user.js>
+
+**方式三**：手动粘贴完整脚本（见下）（油猴脚本）
 
 1. 浏览器安装 Tampermonkey（脚本管理器）。
 2. 打开 Tampermonkey 面板 → **添加新脚本** → 清空模板 → 粘贴 `murin-zh.user.js` 全文 → 保存（当前版本 **v2.6.1**）。
@@ -54,6 +56,10 @@ NPC 名（大会选手、比武场对手等）进了词典会被翻译；如果�
 - 控制台等价写法：`__murinZH.addSkip('Yu Lan Ge')`、`__murinZH.clearSkip()`、`__murinZH.skipList`
 
 名单存在 `localStorage['murin-zh-skip']`，只对完全相同的整串生效。
+
+## 仓库
+
+<https://github.com/LinLei0102/murin-zh> —— 脚本猫通过 Webhook 与本仓库同步：push 即发布。
 
 ## 仓库结构
 
