@@ -59,7 +59,10 @@ NPC 名（大会选手、比武场对手等）进了词典会被翻译；如果�
 
 ## 仓库
 
-<https://github.com/LinLei0102/murin-zh> —— 脚本猫通过 Webhook 与本仓库同步：push 即发布。
+<https://github.com/LinLei0102/murin-zh> —— 脚本猫通过「源码同步」跟这个仓库：
+
+- 同步地址：`https://raw.githubusercontent.com/LinLei0102/murin-zh/main/murin-zh.user.js`（必须是 raw 直链，填仓库首页会解析失败）
+- push 后由 Webhook 触发自动同步；也可在脚本猫里点「保存并同步一次」手动拉取
 
 ## 仓库结构
 
