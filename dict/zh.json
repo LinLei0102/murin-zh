@@ -1762,5 +1762,12 @@
  "Recovered": "已痊愈",
  "% QI ON THE NEXT QI CIRCULATION": "% 真气（下次行气）",
  "Qi on the next Qi Circulation": "真气（下次行气）",
- "QI ON THE NEXT QI CIRCULATION": "真气（下次行气）"
+ "QI ON THE NEXT QI CIRCULATION": "真气（下次行气）",
+ "Beat": "节拍",
+ "BEAT": "节拍",
+ "beat": "节拍",
+ "Drill timing track": "演练节拍轨",
+ "Drill timing": "演练节拍",
+ "On beat": "踩中节拍",
+ "Off beat": "踏错节拍"
 }

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.6.2
+// @version      2.6.3
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -137,6 +137,7 @@
       // 这些词只在特定形态里成立（开关标签 / 被动关键词），参与短语替换会把英文句子搅坏
       On: 1, Off: 1, on: 1, off: 1,
       Swift: 1, Fury: 1, Flow: 1, Pressure: 1, Execution: 1, Rooted: 1,
+      Beat: 1, beat: 1, BEAT: 1,   // 「节拍」只在独立出现时才成立，避免污染 "Beat 3/7" 这类句子
       SWIFT: 1, FURY: 1, FLOW: 1, PRESSURE: 1, EXECUTION: 1, ROOTED: 1 };
     const keys = Object.keys(DICT).filter(function (k) {
       if (SKIP[k]) return false;
@@ -711,7 +712,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.6.2';
+  const VERSION = '2.6.3';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   window.__murinZH = {
