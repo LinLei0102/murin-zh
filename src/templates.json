@@ -1,5 +1,9 @@
 [
  [
+  "^pills yield \\+(\\d+)%$",
+  "丹药产出 +$1%"
+ ],
+ [
   "^MERIDIANS OPENED · \\+(\\d+)% QI ON THE NEXT QI CIRCULATION$",
   "经脉已通 · +$1% 真气（下次行气）"
  ],
