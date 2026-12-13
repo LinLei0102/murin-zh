@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.6.4
+// @version      2.6.5
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -9,6 +9,7 @@
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_xmlhttpRequest
+// @grant        unsafeWindow
 // @connect      scriptcat.org
 // @icon         https://murin-production.up.railway.app/favicon.png
 // @license      MIT
@@ -723,10 +724,10 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.6.4';
+  const VERSION = '2.6.5';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
-  window.__murinZH = {
+  const API = {
     version: VERSION,
     bootAt: BOOT_AT,
     dict: DICT, terms: TERMS, templates: TPL_RAW, translate: trString,
@@ -737,6 +738,11 @@
     get updateStatus() { return updateStatus; },
     get hintEnabled() { return hintEnabled; }
   };
+  window.__murinZH = API;
+  // 脚本管理器带 @grant 时脚本跑在沙箱里，控制台（页面上下文）拿不到 window.__murinZH
+  try {
+    if (typeof unsafeWindow !== 'undefined' && unsafeWindow) unsafeWindow.__murinZH = API;
+  } catch (e) {}
 
   function boot() {
     try {
@@ -747,7 +753,12 @@
     startObserving();
     refreshMenus();
     bindHotkey();
-    setTimeout(checkUpdate, 2500);
+    setTimeout(function () {
+      checkUpdate();
+      if (updateStatus.error && updateStatus.error !== 'disabled') {
+        try { console.warn('[murin-zh] 更新检查未完成：' + updateStatus.error + '（可用 __murinZH.checkUpdate() 手动重试）'); } catch (e) {}
+      }
+    }, 2500);
   }
 
   if (document.readyState === 'loading') {
