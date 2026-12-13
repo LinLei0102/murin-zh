@@ -1,0 +1,10 @@
+Herald||纪事
+herald||纪事
+HERALD||纪事
+This Week's Result||本周战绩
+THIS WEEK'S RESULT||本周战绩
+Next bracket||下一轮
+NEXT BRACKET||下一轮
+Champion||冠军
+CHAMPION||冠军
+Champion:||冠军：
