@@ -1,0 +1,4 @@
+The Sect is already under construction.||门派已在营造中。
+The Sect is under construction.||门派正在营造。
+Already under construction.||已在营造中。
+under construction||营造中

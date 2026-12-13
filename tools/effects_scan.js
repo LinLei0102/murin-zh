@@ -1,0 +1,13 @@
+const fs=require('fs');
+const {trString}=require('../build/trtest.js');
+const cat=JSON.parse(fs.readFileSync('site/api/catalog.json','utf8'));
+const stats=new Set(), others=new Set();
+const walk=(o,key)=>{ if(Array.isArray(o)) return o.forEach(x=>walk(x,key));
+  if(o&&typeof o==='object'){ for(const [k,v] of Object.entries(o)){ if(typeof v==='string'){ if(k==='stat') stats.add(v); else if(k==='label'||k==='note') others.add(v); } else walk(v,k);} } };
+walk(cat,'');
+const missStat=[...stats].filter(s=>trString(s)===null);
+const missOther=[...others].filter(s=>trString(s)===null && /[A-Za-z]{3,}/.test(s));
+console.log('stats', stats.size, 'missing', missStat.length);
+missStat.sort().forEach(s=>console.log('S| '+s));
+console.log('other', others.size, 'missing', missOther.length);
+missOther.slice(0,25).forEach(s=>console.log('O| '+s));

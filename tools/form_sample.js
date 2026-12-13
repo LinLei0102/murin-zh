@@ -1,0 +1,3 @@
+const {trString}=require('../build/trtest.js');
+const cs=['4th Form: Five Tigers Break the Door, Finisher','7th Form: Dragon Roars From Afar, Ranged','8th Form: Twenty-Four Blossoms, Ultimate','6th Form: Thousand Shadows, Ultimate','2nd Form: Chain of Five, Combo','5th Form: Ghost Riposte, Counter','4th Form: Heir\'s Judgement, Finisher'];
+for(const s of cs) console.log((trString(s)||'MISS')+'  <=  '+s);

@@ -1,0 +1,6 @@
+qi||真气
+QI||真气
+absorption||吸收
+Absorption||吸收
+years||年
+yrs||年

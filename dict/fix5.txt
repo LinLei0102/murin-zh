@@ -1,0 +1,27 @@
+Swift: Clash of its Forms when answered||迅捷：被应招时，其招式的交锋更强
+Pressure: Stance damage of its Forms||压制：其招式造成的架势伤害
+Rooted: Clash of its Guard and Counter||沉稳：格挡与反击的交锋更强
+Reduced Qi cost||真气消耗降低
+Reduced Stamina cost||体力消耗降低
+Max HP||气血上限
+Increased Armour||护甲提升
+Increased damage||伤害提升
+Damage per Form landed in the chain||连招中每命中一招的伤害
+After a Finisher lands: +6% Qi||终结技命中后：真气 +6%
+After breaking the foe's Stance: +8% Stamina||击破对手架势后：体力 +8%
+Internal Injury resist||内伤抗性
+Clash (sword)||交锋（剑）
+Evasion||闪避
+Lifesteal||吸血
+strength||力量
+agility||身法
+Guard torso||格挡（躯干）
+Guard head||格挡（头部）
+Guard legs||格挡（护腿）
+Guard arms||格挡（护臂）
+After a Finisher lands: 20% more speed for 3s||终结技命中后：速度提升 20%，持续 3 秒
+After a Dodge: 25% more Dodge power for 3s||闪避后：闪避强度提升 25%，持续 3 秒
+After breaking the foe's Stance: 25% more damage on the next 2 Forms||击破对手架势后：接下来 2 招伤害提升 25%
+After a Dodge: 25% more damage on the next Form||闪避后：下一招伤害提升 25%
+After a Dodge: +8% Stamina||闪避后：体力 +8%
+After a Finisher lands: 30% more Stance damage on the next 2 Forms||终结技命中后：接下来 2 招架势伤害提升 30%

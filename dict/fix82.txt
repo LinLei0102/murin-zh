@@ -1,0 +1,8 @@
+Effects volume||音效音量
+Music volume||音乐音量
+Effects Volume||音效音量
+Music Volume||音乐音量
+Master volume||总音量
+Volume||音量
+Mute||静音
+Muted||已静音

@@ -1,0 +1,25 @@
+Shaolin Vajra Abbot||少林金刚方丈
+Weekly Bracket||每周赛制
+sword||剑
+saber||刀
+fist||拳
+Slot I||栏位一
+Slot II||栏位二
+Slot III||栏位三
+Slot IV||栏位四
+in Qi Circulation||于行气
+ceiling of||上限
+yrs of Internal Energy||年内力
+FORMATION I - THRUST · COMBO||第一式 - 突刺 · 连招
+FORMATION II - SLASH · COMBO||第二式 - 斩击 · 连招
+FORMATION III - PARRY||第三式 - 招架
+FORMATION IV - THRUST · FINISHER||第四式 - 突刺 · 终结技
+FORMATION V - PARRY||第五式 - 招架
++20% SWIFT: CLASH OF ITS FORMS WHEN ANSWERED||+20% 迅捷：被应招时其招式的交锋更强
++50% XP AGAINST A HIGHER REALM||对更高境界 +50% 经验
+FORMS||招式
+CHAIN UP TO||连招上限
+MID||中值
+Numbers at your M5. Mastery raises the strength of every Form in the art (×0.93 today, ×1.03 at M12).||数值按熟练度 5 计。熟练度会提升此武学每一招的威力（今日 ×0.93，熟练度 12 时 ×1.03）。
+Sword Mastery: this art's XP raises it too (damage and Clash of all sword arts).||剑法熟练：此武学所得经验也会提升它（影响所有剑法的伤害与交锋）。
+Damage and Clash of all sword arts||所有剑法的伤害与交锋

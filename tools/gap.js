@@ -1,0 +1,31 @@
+const fs=require('fs');
+const lits=JSON.parse(fs.readFileSync('build/literals.json','utf8'));
+const dict=JSON.parse(fs.readFileSync('dict/zh.json','utf8'));
+const have=new Set(Object.keys(dict));
+const engine=/\bTHREE\.|WebGL|gl_FragColor|#define|#include|#ifdef|KeyframeTrack|BufferGeometry|varying |uniform |void main|precision |attribute |Matrix4|Quaternion|Interpolant|Euler|PropertyBinding|raycast|shader|Shader|PMREM|Cubemap|ToneMapping|WEBGL_|EXT_|geometry|Geometry|Material |Camera|WebXR|Scene|renderTarget|framebuffer|texture|Texture|layout\(|vec[234]|gl_/i;
+const tw=/^(bg|text|border|flex|grid|gap|px|py|pt|pb|pl|pr|mx|my|mt|mb|w|h|size|min|max|rounded|shadow|ring|font|leading|tracking|items|justify|inset|top|bottom|left|right|z|absolute|relative|fixed|sticky|overflow|whitespace|uppercase|animate|chamfer|mask|pointer|select|object|fill|stroke|opacity|transition|duration|origin|rotate|scale|translate|backdrop|outline|order|col|row|space|divide|from|to|via|cursor|touch|aspect|shrink|grow|basis|self|place|content|hidden|inline|block|static|isolate|mix|blur|brightness|contrast|grayscale|sepia|saturate|hue|invert|drop|filter|last|first|odd|even|group|peer|sm|md|lg|xl|hover|focus|active|disabled|dark|motion|print|supports|aria|data|sr|mt|mb)-/;
+const pathData=s=>/^[MmLlHhVvCcSsQqTtAaZz][0-9\s.,-]/.test(s);
+const out=new Map();
+for(const l of lits){
+  const s=l.raw.trim(); if(!s||s.length>160) continue;
+  if(!/[A-Za-z]{2,}/.test(s)) continue;
+  if(/[\u4e00-\u9fff]/.test(s)) continue;
+  if(have.has(s)) continue;
+  if(engine.test(s)||pathData(s)) continue;
+  if(/^(https?:)?\/\//.test(s)||s.startsWith('/')||s.startsWith('data:')) continue;
+  if(/\.(js|css|png|jpe?g|svg|woff2?|webp|mp3|ogg|json|glsl|glb|hdr|ktx2)$/i.test(s)) continue;
+  if(/^[a-z0-9_.-]+$/.test(s)) continue;
+  if(/^[A-Z][A-Z0-9_]{2,}$/.test(s)) continue;
+  if(/^[a-z][a-zA-Z0-9]*$/.test(s)) continue;
+  if(/^[\d\s.,%+\/·:()×-]+$/.test(s)) continue;
+  const toks=s.split(/\s+/); let twn=0; for(const t of toks) if(tw.test(t)) twn++;
+  if(toks.length>1 && twn/toks.length>0.4) continue;
+  if(/\$\{|=>|function|return |const |let |catch|throw|null|undefined|NaN|!==|===/.test(s)) continue;
+  if(!out.has(s)) out.set(s,0);
+  out.set(s,out.get(s)+1);
+}
+const arr=[...out.keys()].sort((a,b)=>b.length-a.length);
+fs.writeFileSync('build/gap.json',JSON.stringify(arr,null,1));
+fs.writeFileSync('build/gap.txt',arr.join('\n'));
+console.log('gap candidates',arr.length);
+console.log(arr.slice(0,80).join(' | '));

@@ -1,0 +1,16 @@
+thrust||刺
+combo||连击
+slash||斩
+parry||招架
+finisher||终结
+feint||虚招
+counter||反击
+ultimate||绝招
+multi-hit||多段
+crush||砸击
+qi-projectile||真气弹
+release||释放
+third-rate||三流
+second-rate||二流
+first-rate||一流
+supreme-master||超绝顶

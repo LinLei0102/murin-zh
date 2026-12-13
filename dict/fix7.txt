@@ -1,0 +1,5 @@
+Acupuncture opens at Infirmary Lv.1.||针灸在医馆 Lv.1 开放。
+Acupuncture opens at Infirmary Lv.2.||针灸在医馆 Lv.2 开放。
+Acupuncture opens at Infirmary Lv.3.||针灸在医馆 Lv.3 开放。
+Acupuncture opens at Infirmary Lv.4.||针灸在医馆 Lv.4 开放。
+Acupuncture opens at Infirmary Lv.5.||针灸在医馆 Lv.5 开放。

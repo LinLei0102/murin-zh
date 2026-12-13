@@ -1,0 +1,10 @@
+const fs=require('fs');
+const bodies=JSON.parse(fs.readFileSync('build/mail_bodies.json','utf8'));
+const hit=bodies.find(b=>b[1].includes('Black Pine'));
+const j=JSON.parse(hit[1]);
+const found=[];
+const walk=(o,p)=>{ if(Array.isArray(o)) return o.forEach((x,i)=>walk(x,p+'['+i+']'));
+  if(o&&typeof o==='object'){ for(const [k,v] of Object.entries(o)){ if(typeof v==='string'&&v.length>40) found.push([p+'.'+k, v]); else walk(v,p+'.'+k);} } };
+walk(j,'');
+console.log('long strings', found.length);
+found.slice(0,8).forEach(([p,s])=>console.log(p+' :: '+s.slice(0,90)));

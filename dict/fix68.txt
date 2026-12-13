@@ -1,0 +1,6 @@
+Closed-Door Meditation||闭关打坐
+CLOSED-DOOR MEDITATION||闭关打坐
+Closed-door meditation||闭关打坐
+Attempts||次数
+attempts||次数
+Attempt||次数

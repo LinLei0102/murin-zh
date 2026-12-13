@@ -1,0 +1,95 @@
+5th Form: Plum Blossom Storm||第五招：梅花骤雨
+Technique ceiling reached||心法已达上限
+No items in storehouse.||库房中没有物品。
+Wulin Tournament rounds||武林大会轮次
+No exchanges recorded.||暂无交锋记录。
+Seclusion costs double||闭关代价翻倍
+Murim Ranking sections||武林排行分区
+Prize sent to Mailbox||奖励已寄至信鸽
+Realm ceiling reached||境界已达上限
+Last season's top 10.||上赛季前十。
+E.g.: Cheon Yeo Woon||例：天如云
+出關 · Seclusion over||出关 · 闭关结束
+Qi and Stamina cost||真气与体力消耗
+Daily reward ready||每日奖励可领取
+行 Continue the run||行 继续此程
+Seclusion: collect||闭关：收取
+Ten Great Masters||十大宗师
+All zones retaken||全区域已夺回
+Equipment total||装备合计
+Leave seclusion||出关
+Awaiting winner||等待对手
+Forms per chain||每轮连招数
+Nothing to gain||无所得
+E.g.: Lone Pine||例：孤松
+Seal the doors||关门落锁
+Meridians open||经脉开启
+Enlightenments||顿悟
+Next milestone||下一个里程碑
+Audio controls||音频控制
+Restore drill||恢复一场演练
+Qi-projectile||真气弹
+Injury Resist||内伤抗性
+Higher Realm||更高境界
+行 Next fight||行 下一战
+Complete now||立即完成
+Rising Stars||新星
+chain damage||连招伤害
+Realm tiers||境界层级
+Conditional||条件触发
+Weak weapon||兵器不合
+Extra drill||额外演练
+chain speed||连招速度
+Form power||招式威力
+Also feeds||同时供给
+Tournament||大会
+All styles||全流派
+Sect Ranks||门派位阶
+Collection||收藏
+Comparing||对比
+Zone Sets||区域套装
+Try again||再来一次
+Pill shop||丹药铺
+✓ Cleared||✓ 已通过
+Character||角色
+Opponents||对手
+Momentum||势头
+Ultimate||绝招
+Ext / Qi||外功 / 真气
+Cooldown||冷却
+Rankings||排行
+Quarters||居所
+Qinggong||轻功
+Log out||退出登录
+Collect||收取
+Dismiss||解散
+Passive||被动
+Used in||用于
+Martial||武学
+Missing||缺失
+Season||赛季
+Source||来源
+damage||伤害
+Ranged||远程
++1 now||立即 +1
+Prizes||奖励
+Status||状态
+Purge||清毒
+(NPC)||（NPC）
+Watch||观战
+Owned||持有
+歸 End||歸 结束
+Tempo||节奏
+Combo||连招
+Semis||半决赛
+Final||决赛
+Swap||更换
+Yang||阳
+You||你
+Win||胜
+Yin||阴
+PvE||秘境
+PvP||比武
+Buy||购买
+All||全部
+KO||击倒

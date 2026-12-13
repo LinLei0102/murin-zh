@@ -1,0 +1,55 @@
+Cadet's Thrust||新兵突刺
+Serpent's Tongue||蛇信
+Rising Cut||上撩
+Seven Turns||七转
+Coiling Guard||盘蛇守
+Iron Guard||铁架
+Demon's Fang||魔牙
+Venom Fang||毒牙
+Snake's Recoil||蛇反
+Combo||连招
+Parry||招架
+Finisher||终结技
+Counter||反击
+Demonic Cadet Sword||魔教弟子剑
+Demonic Cadet Fist||魔教弟子拳
+Demonic Phantom Blade||魔影刀
+Eighteen Dragon Subduing Palms||降龙十八掌
+Executioner's Saber||刽子手刀
+Five Fury Fist||五怒拳
+Five Tigers Breaking Door Saber||五虎破门刀
+Heavenly Demonic Sword Technique||天魔剑法
+Hundred Step Divine Fist||百步神拳
+Mad Bull Blade Art||蛮牛刀法
+Plum Blossom Sword Technique||梅花剑法
+Raging Sura Blade||怒修罗刀
+Seven Snake Sword||七蛇剑
+Taiyi Flummox Sword||太乙迷魂剑
+Crushing Rock Exploding Fist||碎石爆拳
+Universal Origin Art||万源功
+Light Body Technique||轻身术
+Bandit on the road||路匪
+Dock toll||码头抽税
+Harbor tavern||港口酒馆
+Wolf in the foothills||山麓之狼
+Burning warehouse||起火货栈
+Lookout on the ridge||岭上瞭望
+Ronin of the gorge||峡谷浪人
+Village rooftops||村中屋顶
+Bandit camp||盗匪营地
+Mercenary barracks||佣兵营房
+The ferry||渡船
+The gang's forge||帮派铁铺
+Black Pine Chief's Lair||黑松寨主巢穴
+won||胜
+next||下一战
+locked||未解锁
+Won||胜
+Loading||载入中
+free · equip||免费 · 装备
+Show what it does||查看效果
+See what it does||查看效果
+Collapse||收起
+what it gives||效果
+-piece||件套
+/s||/秒

@@ -1,0 +1,3 @@
+const {trString}=require('../build/trtest.js');
+const cs=["1st Form: Cadet's Thrust, Combo",'3rd Form: Coiling Guard, Parry','4th Form: Demon\'s Fang, Finisher','5th Form: Snake\'s Recoil, Counter','Fight 1 · Bandit on the road (won)','Fight 7 · Black Pine Chief\'s Lair (won)','M10 +14%','M1/12','Mastery 1 of 12: what it gives','Demonic Cadet Sword. Show what it does','Martial Art slot I: Demonic Cadet Sword. See what it does','Qinggong: Light Body Technique. See what it does','Cultivation Technique: Universal Origin Art. See what it does','Eighteen Dragon Subduing Palms. Show what it does','Loading','-piece','/s'];
+for(const s of cs) console.log((trString(s)||'MISS')+'  <=  '+s.slice(0,52));

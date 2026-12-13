@@ -1,0 +1,4 @@
+Win a fight where your Torso or Head dropped to 25% or less.||在一场战斗中获胜，且躯干或头部曾降至 25% 或更低。
+Current mission and Sect alerts||当前任务与门派提醒
+Inspect Sect Leader||查看掌门
+Close inspector||关闭查看面板

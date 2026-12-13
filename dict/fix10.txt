@@ -1,0 +1,18 @@
+Sect works||门派营造
+In ruins · no master||已成废墟 · 尚无师父
+Pills and purge||炼丹与清毒
+Technique index||心法目录
+Qi Circulation in progress||行气中
+Qi Circulation · Seclusion||行气 · 闭关
+Your Realm's challengers beaten||本境界挑战者已击败
+No wound||无伤
+Ready||就绪
+Craft||工艺
+Level||等级
+Works: Sect||营造：门派
+Close||关闭
+Open||打开
+Locked||未开放
+Upgrading||升级中
+Sealed||封闭
+Built||已建成

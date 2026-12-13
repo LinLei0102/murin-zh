@@ -1,0 +1,9 @@
+Up to +||每次最多 +
+ XP / drill||经验
+XP / drill||经验
++1 IN||+1 倒计时
++1 in||+1 倒计时
+Full in||满于
+In seclusion for||已闭关
+Full: time past the cap does not count.||满：超出上限的时间不计。
+Training Yard, to restore body drills||演武场，用以恢复体魄演练

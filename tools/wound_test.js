@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['A defeat (or draw) in a zone, event or Arena, a Qi Deviation or a failed breakthrough.','a Qi Deviation','a failed breakthrough','A defeat (or draw) in a zone, event or Arena']) console.log(JSON.stringify(trString(s))+'  <=  '+s.slice(0,60));

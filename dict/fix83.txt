@@ -1,0 +1,3 @@
+Recovering||疗伤中
+recovering||疗伤中
+Recovered||已痊愈

@@ -1,0 +1,2 @@
+Stance break||破防
+Guard Break||破格挡

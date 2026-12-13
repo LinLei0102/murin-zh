@@ -1,0 +1,24 @@
+Qi||真气
+x||×
+X||×
+BLEED||流血
+WOUND||伤势
+BURN||灼烧
+POISON||中毒
+STUN||眩晕
+EXPOSED||破绽
+BROKEN||已破
+STANCE||架势
+GUARD||格挡
+DODGE||闪避
+PARRY||招架
+COUNTER||反击
+CLASH||交锋
+FINISHER||终结技
+STEADY||稳
+FALLEN||倒地
+STAGGERING||踉跄
+WOUNDED||受伤
+STANCE BREAK||破防
+QI||真气
+HP||气血

@@ -1,0 +1,9 @@
+Heal the wound at the Infirmary||去医馆疗伤
+Wound Shattered: the hero cannot fight||伤势崩坏：侠客已无法再战
+Shattered Wound||崩坏之伤
+Shattered||崩坏
+Incapacitated||无法行动
+Deep Wound||深伤
+Severe Wound||重伤
+Light Wound||轻伤
+Critical Wound||濒死之伤

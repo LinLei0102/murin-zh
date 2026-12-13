@@ -1,0 +1,10 @@
+const fs=require('fs');
+const {trString}=require('../build/trtest.js');
+const tc=['+12% Swift: Clash of its Forms when Answered','+40% Fury: Its Forms as the Torso Empties','+25% Flow: Its Forms per Form Landed Before','+15% Pressure: Stance Damage of its Forms','+40% Execution: Its Forms on an Open Target','+40% Rooted: Clash of its Guard and Counter'];
+for(const s of tc) console.log((trString(s)?'OK ':'MISS ')+s);
+const cat=JSON.parse(fs.readFileSync('site/api/catalog.json','utf8'));
+const hits=[];
+const walk=(o,p)=>{ if(Array.isArray(o)) return o.forEach((x,i)=>walk(x,p+'['+i+']'));
+  if(o&&typeof o==='object'){ for(const [k,v] of Object.entries(o)){ if(typeof v==='string'&&/Clash of its (forms|guard)/i.test(v)) hits.push(p+'.'+k+' = '+v); else walk(v,p+'.'+k);} } };
+walk(cat,'');
+console.log('catalog hits:', hits.length); hits.slice(0,5).forEach(h=>console.log(' - '+h.slice(0,110)));

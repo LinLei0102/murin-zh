@@ -1,0 +1,3 @@
+is ready …||已就绪
+is ready ...||已就绪
+is ready…||已就绪

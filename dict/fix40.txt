@@ -1,0 +1,33 @@
+requires||需要
+Breakthrough attempts||突破尝试
+Breakthrough attempt||突破尝试
+Milestones pay||里程碑奖励
+Deep in||转为深伤将用
+Shattered in||崩坏将用
+until collected||直到收取
+slots||栏位
+Space / Enter or tap||空格 / 回车，或点按
+on the gold mark||命中金色标记
+MARTIAL ARTS||武功
+Martial Arts||武功
+CULTIVATION TECHNIQUE||心法
+Cultivation Technique||心法
+SWORD||剑
+SABER||刀
+FIST||拳
+STR||力量
+AGI||身法
+opens at||开放于
+REOLL||刷新
+REROLL||刷新
+DAILY TICKETS||每日门票
+Daily tickets||每日门票
+Daily||每日
+Yellow Rank||黄阶
+Heaven Rank||天阶
+Earth Rank||地阶
+Mystic Rank||玄阶
+1st reach||首达
+Jade Gate Swordsman||玉门剑客
+Qi Circulation, with a steadier Qi flow. Lasts until the next circulation.||，真气流转更稳。持续至下次行气。
+Internal Energy on the next Qi Circulation||下次行气内力 +

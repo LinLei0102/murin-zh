@@ -1,0 +1,17 @@
+Equip||装备
+Equipped||已装备
+Remove||卸下
+Nothing for this slot yet.||此栏位暂无物品。
+The needles open the Meridians and steady the Qi flow until your next circulation.||银针开通经脉，稳住真气流转，直到下一次行气。
+Qi on next Qi Circulation||下次行气时真气
+% Qi on next Qi Circulation||% 下次行气时真气
+Attack||攻击
+Defense||防御
+Sword||剑
+Saber||刀
+Fist||拳
+legs||护腿
+arms||护臂
+head||头部
+torso||躯干
+Increased attack speed||攻速提升

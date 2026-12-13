@@ -1,0 +1,11 @@
+Known in the Province||省内闻名
+Known in the City||城中闻名
+Known in the Sect||门内闻名
+Known in the Realm||天下闻名
+Known across the Realm||天下闻名
+Known in the region||本地闻名
+Sells every manual||出售全部秘籍
+sells every manual||出售全部秘籍
+Sells advanced manuals||出售高深秘籍
+Sells basic manuals||出售基础秘籍
+Sells manuals||出售秘籍

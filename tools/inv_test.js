@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['Copper Thumb Ring is ready in your inventory','Cold Iron Mail Vest is ready in your inventory']) console.log((trString(s)||'MISS')+'  <=  '+s);

@@ -1,0 +1,6 @@
+Recovering||恢复中
+Cultivating Qi||行气修炼
+Drilling Body||淬炼体魄
+On Expedition||出征在外
+Wandering Sect||流浪门派
+Incapacitated: the hero cannot fight||无法行动：侠客已无法再战

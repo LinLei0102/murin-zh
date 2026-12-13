@@ -1,0 +1,5 @@
+MERIDIANS OPENED||经脉已通
+Meridians opened||经脉已通
+Meridians Opened||经脉已通
+Internal Energy on the next Qi Circulation||内力（下次行气）
+Internal Energy on the next Qi Circulation.||内力（下次行气）

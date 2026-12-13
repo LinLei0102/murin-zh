@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['MERIDIANS OPEN · +20% QI ON NEXT CIRCULATION','% Qi on next circulation','MERIDIANS OPEN','MERIDIANS OPENED']) console.log((trString(s)||'MISS')+'  <=  '+s);

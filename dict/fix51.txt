@@ -1,0 +1,7 @@
+chain up to||连招上限
+Chain up to||连招上限
+Thrust||刺
+Slash||斩
+Parry||招架
+Finisher||终结技
+Combo||连招

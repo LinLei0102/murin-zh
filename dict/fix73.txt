@@ -1,0 +1,6 @@
+Grade||品阶
+In slot I||位于栏位一
+In slot II||位于栏位二
+In slot III||位于栏位三
+Mastery rises by using the art in fights.||熟练度通过战斗中使用该武学提升。
+OK||确定

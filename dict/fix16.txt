@@ -1,0 +1,22 @@
+Bleed||流血
+Chill||寒气
+Burn||灼烧
+Sealed Acupoint||封穴
+Illusion||幻象
+Exposed||破绽
+Internal Injury||内伤
+Stunned||眩晕
+Stance Break||破防
+Fury||怒意
+Parried||已招架
+Dodged||已闪避
+Countered||已反击
+Traded blows||互交一招
+Release||释放
+Trade||交招
+Graze||擦过
+chill||寒气
+seal||封穴
+illusion||幻象
+injured||内伤
+fury||怒意

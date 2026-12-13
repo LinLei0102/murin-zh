@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['4 challengers of your Realm','1 challenger of your Realm','4','challengers of your Realm']) console.log(JSON.stringify(trString(s))+'  <=  '+s);

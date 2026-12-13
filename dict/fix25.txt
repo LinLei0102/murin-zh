@@ -1,0 +1,19 @@
+Stone Lift||举石
+STONE LIFT||举石
+Plum Post Footwork||梅花桩步法
+PLUM POST FOOTWORK||梅花桩步法
+Horse Stance Breathing||马步调息
+HORSE STANCE BREATHING||马步调息
+Sink and hold||沉身不动
+Lift on the breath||随呼吸起落
+Step on the mark||踏在标记上
+Perfect||完美
+PERFECT||完美
+Good||良好
+GOOD||良好
+Miss||失手
+MISS||失手
+START||开始
+Start||开始
+Cancel||取消
+CANCEL||取消

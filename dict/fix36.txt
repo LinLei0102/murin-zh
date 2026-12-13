@@ -1,0 +1,5 @@
+Run the drills at the Training Yard||去演武场完成演练
+Run the drills at the Training Yard.||去演武场完成演练。
+RUN THE DRILLS AT THE TRAINING YARD||去演武场完成演练
+UP TO +400 XP/DRILL||每次演练最多 +400 经验
+DRILL||演练

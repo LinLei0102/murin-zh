@@ -1,0 +1,48 @@
+Steady||稳
+steady||稳
+Staggering||踉跄
+staggering||踉跄
+Wounded||受伤
+wounded||受伤
+Fallen||倒地
+fallen||倒地
+Stunned||眩晕
+stunned||眩晕
+Exposed||破绽
+exposed||破绽
+Broken||已破
+broken||已破
+Bleed||流血
+bleed||流血
+Fight status||战斗状态
+Fight Status||战斗状态
+FIGHT STATUS||战斗状态
+Back||返回
+← Back||← 返回
+← BACK||← 返回
+Sound||音效
+SOUND||音效
+Defeat||败北
+DEFEAT||败北
+Victory||胜利
+VICTORY||胜利
+New Master||新师父
+NEW MASTER||新师父
+Received||获得
+RECEIVED||获得
+Enlightenment||顿悟
+ENLIGHTENMENT||顿悟
+XP||经验
+Retry||重试
+RETRY||重试
+Retry (from start)||重试（从头开始）
+RETRY (FROM START)||重试（从头开始）
+Retry (current node)||重试（当前节点）
+RETRY (CURRENT NODE)||重试（当前节点）
+View history||查看历史
+VIEW HISTORY||查看历史
+Heal (infirmary)||疗伤（医馆）
+HEAL (INFIRMARY)||疗伤（医馆）
+Heal||疗伤
+HEAL||疗伤
+Return||返回

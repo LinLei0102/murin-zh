@@ -1,0 +1,3 @@
+EQUIP GEAR FOR THE EMPTY SLOT||为空栏位装备
+Equip gear for the empty slot||为空栏位装备
+is ready||已就绪

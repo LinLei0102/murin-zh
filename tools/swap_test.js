@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['Already in another slot: the two swap places.','Already in another slot: the two swap places']) console.log((trString(s)||'MISS')+'  <=  '+s);

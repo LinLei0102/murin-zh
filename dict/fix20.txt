@@ -1,0 +1,13 @@
+Train in the closed room||在闭关室修炼
+TRAIN IN THE CLOSED ROOM||在闭关室修炼
+1 pill ready to circulate||有 1 枚丹药可行气
+Heal now||立即疗伤
+HEAL NOW||立即疗伤
+Unfit for combat||无法作战
+of body in the next fight||下场战斗中的体魄
+Turns into||可自愈为
+on its own in||，约需
+No pill tolerance built up yet.||尚未积累丹药耐受。
+Qi Deviation||走火入魔
+Training complete||修炼完成
+Meditation||打坐

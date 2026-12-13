@@ -1,0 +1,8 @@
+Light||轻伤
+Severe||重伤
+Critical||濒死
+Deep||深伤
+Grave||危伤
+Moderate||中伤
+Grazed||擦伤
+Wound||伤势

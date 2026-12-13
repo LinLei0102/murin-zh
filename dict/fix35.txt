@@ -1,0 +1,26 @@
+Cheon Ma's Shadow||天魔影
+Nokrim Iron Sovereign||绿林铁霸王
+Shaolin Vaira Abbot||少林金刚方丈
+Demonic Blade Guardian||魔刀护法
+Blood Demon Vanguard||血魔先锋
+Flame Hall Captain||炎堂统领
+Mount Hua Sword Elder||华山剑长老
+Yangtze River Reaver||长江劫客
+Cheon-Gwang Cadet||天光剑徒
+Black Market Saber||黑市刀客
+WEEKLY BRACKET||每周赛制
+Weekly bracket||每周赛制
+CLOSES IN||剩余
+Closes in||剩余
+CHALLENGE||挑战
+Challenge||挑战
+Runner-up||亚军
+Semifinalist||四强
+Out in the quarterfinals||止步八强
+WORKS||营造中
+Works||营造中
+The snow lotus of the Tianshan peaks (天山雪蓮湯): flesh and bone renewed, ready for four drills.||天山雪莲入汤：血肉筋骨焕然一新，可支撑四场演练。
+A root older than any Sect (千年人參湯): the body forgets its fatigue and readies three drills.||比任何门派都古老的参根：一饮之下忘却疲乏，可支撑三场演练。
+Tiger bone simmered through the night (虎骨湯): knits sore sinew fast enough to ready two drills.||虎骨彻夜慢炖，酸痛的筋络迅速愈合，可支撑两场演练。
+A hot herbal brew (藥湯): eases strained muscles and tendons, readying one drill.||一碗热草药汤，松开紧绷的筋肉，可支撑一场演练。
+Drills · +1 every||演练 · 每回 +1，每隔

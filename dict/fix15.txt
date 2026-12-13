@@ -1,0 +1,8 @@
+再 RETRY (FROM START)||再 重试（从头）
+再 RETRY (CURRENT NODE)||再 重试（当前节点）
+再 Retry (from start)||再 重试（从头）
+再 Retry (current node)||再 重试（当前节点）
+VIEW HISTORY||查看历史
+5 skills||5 项武功
+skills||项武功
+skill||项武功

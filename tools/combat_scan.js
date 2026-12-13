@@ -1,0 +1,10 @@
+const fs=require('fs');
+const {DICT}=require('../build/trtest.js');
+const lits=JSON.parse(fs.readFileSync('build/literals.json','utf8'));
+const u=[...new Set(lits.map(l=>l.raw))];
+const want=/BLEED|STAGGER|FALLEN|STEADY|WOUNDED|EXPOSED|FIGHT STATUS|ENLIGHTENMENT|RETRY|VIEW HISTORY|RECEIVED|NEW MASTER|Run total|DEFEAT|VICTORY|STUNNED|SOUND|surrender|SURRENDER/i;
+console.log('=== direct hits ===');
+console.log(u.filter(s=>want.test(s)&&s.length<80).join(' | '));
+const caps=u.filter(s=>/^[A-Z][A-Z0-9 ()\/·.-]{1,26}$/.test(s)&&!/^(HEX|RGB|HSL|URL|HTTP|JSON|CSS|SVG|PNG|JPEG|WEBP|GLTF|KTX|HDR|UTF|EPS|NaN|OK|ID|EN|VS|X|Y|Z|A|R|G|B|W|H)$/.test(s));
+console.log('=== ALLCAPS candidates:', caps.length, '===');
+console.log(caps.filter(s=>!DICT[s]).join(' | '));

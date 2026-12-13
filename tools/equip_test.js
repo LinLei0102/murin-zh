@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['EQUIP GEAR FOR THE EMPTY SLOT','Copper Thumb Ring is ready …','Copper Thumb Ring is ready ...','Cold Iron Mail Vest is ready']) console.log((trString(s)||'MISS')+'  <=  '+s);

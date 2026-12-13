@@ -1,0 +1,8 @@
+BACK TO||返回
+Back to||返回
+GUARD BREAK||破防
+Guard break||破防
+ENEMY||敌
+Enemy||敌
+CHAIN||连击
+Chain||连击

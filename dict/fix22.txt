@@ -1,0 +1,19 @@
+Music and effects||音乐与音效
+MUSIC AND EFFECTS||音乐与音效
+Circulate · Circular||行气 · 循环
+CIRCULATE · CIRCULAR||行气 · 循环
+Combat XP||战意经验
+COMBAT XP||战意经验
+Qi Circulation||行气
+In inventory||行囊中
+Safe circulations left (no Qi Deviation):||可安全行气次数（不会走火入魔）：
+PILL||丹药
+Pill||丹药
+Enter seclusion||进入闭关
+ENTER SECLUSION||进入闭关
+Seclusion||闭关
+Breakthrough||突破
+Take the stage||登台
+再 重试（从头）||再次 重试（从头）
+再 重试（当前节点）||再次 重试（当前节点）
+再 重试（从头）/重试（当前节点）||再次 重试

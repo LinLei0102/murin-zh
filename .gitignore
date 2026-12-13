@@ -1,0 +1,14 @@
+# 构建产物与快照（体积大、可重建）
+build/
+site/
+node_modules/
+
+# 截图与临时产物
+report/screenshots/
+report/*.png
+*.log
+*.tmp
+
+# 系统
+Thumbs.db
+.DS_Store

@@ -1,0 +1,2 @@
+in your inventory||在你的行囊中
+is ready in your inventory||已在行囊中，可装备

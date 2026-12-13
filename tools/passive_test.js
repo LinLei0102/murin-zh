@@ -1,0 +1,3 @@
+const {trString}=require('../build/trtest.js');
+const cases=['+12% SWIFT: CLASH OF ITS FORMS WHEN ANSWERED','+40% FURY: ITS FORMS AS THE TORSO EMPTIES','+25% FLOW: ITS FORMS PER FORM LANDED BEFORE','+30% FLOW: ITS FORMS PER FORM LANDED BEFORE','+15% PRESSURE: STANCE DAMAGE OF ITS FORMS','+40% EXECUTION: ITS FORMS ON AN OPEN TARGET','+40% ROOTED: CLASH OF ITS GUARD AND COUNTER',"Blade Mastery: this art's XP raises it too (damage and Clash of all saber arts).","Unarmed Mastery: this art's XP raises it too (damage and Clash of all fist arts)."];
+for(const s of cases) console.log(JSON.stringify(trString(s))+'  <=  '+s.slice(0,58));

@@ -1,0 +1,3 @@
+const {trString}=require('../build/trtest.js');
+const list=['Sect works','In ruins · no master','Pills and purge','Technique index','Qi Circulation in progress','Qi Circulation · Seclusion','Your Realm\'s challengers beaten','No wound','Wound Severe','In ruins. No master tends this place yet: follow the Main Questline, and whoever you bring from the road raises this work.','Stunned: cannot attack or react until it passes, and is open to the Finisher.'];
+for(const s of list) console.log((trString(s)||'MISS')+'   <=  '+s.slice(0,50));

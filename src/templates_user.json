@@ -1,0 +1,42 @@
+[
+ [
+  "^(.+?) Sect$",
+  "$1 门派"
+ ],
+ [
+  "^(.+?) Sect · Sect Leader$",
+  "$1 门派 · 掌门"
+ ],
+ [
+  "^(.+?) sect compound$",
+  "$1 门派驻地"
+ ],
+ [
+  "^Seal of the (.+)$",
+  "$1之印"
+ ],
+ [
+  "^(.+?) with current equipment$",
+  "$1 当前装备"
+ ],
+ [
+  "^(.+?) finishing the Qi Circulation$",
+  "$1 行气完毕"
+ ],
+ [
+  "^(.+?) circulating Qi$",
+  "$1 正在行气"
+ ],
+ [
+  "^(.+?) · Qi ×(.+)$",
+  "$1 · 真气 ×$2"
+ ],
+ [
+  "^(.+?) is on the road$",
+  "$1 已上路"
+ ],
+ [
+  "^Sect of (.+)$",
+  "$1 门派"
+ ]
+]

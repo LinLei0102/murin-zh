@@ -1,0 +1,122 @@
+Common||普通
+Rare||稀有
+Epic||史诗
+Legendary||传说
+Basic||基础
+Secret||秘传
+Advanced||高级
+Orthodox||正统
+Unorthodox||邪道
+Independent||独行
+Demonic||魔道
+Neutral||中立
+Vermilion||朱
+Jade||玉
+Plum||梅
+Gold||金
+Ink||墨
+Sword Mastery||剑法熟练
+Blade Mastery||刀法熟练
+Unarmed Mastery||拳法熟练
+Infirmary Physician||医馆医师
+Alchemist Elder||丹房长老
+Library Keeper||藏经阁执事
+Senior Brother||师兄
+Yard Instructor||演武场教习
+Martial Instructor||武道教习
+Nameless Master||无名师父
+Physician Yoon||尹医师
+Instructor Baek||白教习
+Elder Seo||徐长老
+Kwon Tae-sik||权泰植
+Hwang Do-sa||黄道士
+Mu-yeong||武英
+Sect Leader||掌门
+Compound overview||驻地总览
+Memorial Tablet||灵位
+Contact Sheet||动作摘要
+Animation Lab Gallery||动作实验馆
+Jump all to step:||跳至步骤：
+Slow-Mo:||慢放：
+Pause All||全部暂停
+Play All||全部播放
+Show Video||显示演示
+Hide Error||收起报错
+Show Error||展开报错
+Close (Esc)||关闭（Esc）
+Last Words||遗言
+Resync||重新同步
+Prev||上一页
+Next||下一页
+← Prev||← 上一页
+Next →||下一页 →
+Pause||暂停
+Speed||速度
+Location||位置
+Match||对局
+Idle||待机
+Hit||命中
+Show||显示
+Walk Forward||前行
+Dash Step-In||突进
+Step Back||后撤
+Full Kata||整套招式
+Qi Clash||真气对拼
+Multi-hit||多段
+Thrust||刺
+Pounce||扑
+Crush||砸
+Slash||斩
+Feint||虚招
+Bite Lunge||咬扑
+Claw Rake||爪掠
+Stagger||踉跄
+Knockback||击退
+Heavy Hit Taken: Stagger & Knockback||受重击：踉跄与击退
+Victory Pose & Defeat State||胜利姿态与败北状态
+On the Edge of Death||生死一线
+The End of the Art||武之尽头
+The Sky Above the Sky||天外有天
+Thousand Paths||千条路
+Two Swords Still||双剑静止
+Blade Meets Blade||刃刃相交
+Finish a fight in a draw.||以平局结束一场战斗。
+If your blade met another's, perhaps the answer would be reflected.||若你的兵刃与另一柄相交，答案或许会映照出来。
+Whoever has never stood one step from the end does not know where the path begins.||从未站到尽头一步之外的人，不知路自何处起。
+Commanding downward cleaves punctuated by pressurized holds and devastating demonic arcs.||自上而下的压制劈砍，间以凝滞的蓄劲与霸道的魔气弧斩。
+Deep horse-stance weight transfers driving explosive open-palm shockwaves.||深扎马步的重心转换，催出爆裂的开掌气浪。
+Ferocious wide-arc saber momentum chaining heavy diagonal cuts.||凶悍的大弧刀势，连缀成沉重的斜劈。
+Healthy||无恙
+Abandoned||废弃
+Open Meridians||打通经脉
+Cure shop||疗伤
+Recovery Elixir||回元散
+No wound: the next fight starts with a whole body.||无伤：下一战将以完好之身开始。
+Every||每
+Fighting Stance||架势
+01 Stance||01 架势
+02 Walk||02 行走
+03 Dash||03 冲刺
+04 Opener Hit||04 起手命中
+05 Feint Hit||05 虚招命中
+06 Storm Flurry||06 暴风连打
+07 Head Return||07 收势
+08 Qi Release||08 真气外放
+09 Parry Clash||09 招架交锋
+10 Dodge Slip||10 闪避侧移
+11 Stagger||11 踉跄
+12 Finisher Impact||12 终结技命中
+13 Dantian Collapse||13 丹田崩坏
+14 Victory & KO||14 胜利与击倒
+1. Fighting Stance||1. 架势
+2. Walk & Step Back||2. 行走与后撤
+3. Dash-In||3. 突进
+4. Full Kata & Hits||4. 全套招式与命中
+5. Parry & Dodge||5. 招架与闪避
+6. Heavy Hit Stagger||6. 重击踉跄
+7. Finisher & Dantian KO||7. 终结技与丹田受创
+8. Victory & Defeat||8. 胜利与败北
+Recovery Elixir||回元散
+Abandoned hall||废弃的堂口
+Elixir||灵药
+Decoction||汤药

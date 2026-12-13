@@ -1,0 +1,938 @@
+[
+ [
+  "^MERIDIANS OPENED · \\+(\\d+)% QI ON THE NEXT QI CIRCULATION$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^Meridians opened · \\+(\\d+)% Qi on the next Qi Circulation$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^MERIDIANS OPEN · \\+(\\d+)% QI ON THE NEXT QI CIRCULATION$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^Meridians open · \\+(\\d+)% Qi on the next Qi Circulation$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^MERIDIANS OPENED · \\+(\\d+)% QI ON NEXT CIRCULATION$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^Meridians opened · \\+(\\d+)% Qi on next circulation$",
+  "经脉已通 · +$1% 真气（下次行气）"
+ ],
+ [
+  "^GUARD BREAK -(\\d+)$",
+  "破格挡 -$1"
+ ],
+ [
+  "^Guard break -(\\d+)$",
+  "破格挡 -$1"
+ ],
+ [
+  "^Guard Break -(\\d+)$",
+  "破格挡 -$1"
+ ],
+ [
+  "^6th Form: (.+), (.+)$",
+  "第六式：$1，$2"
+ ],
+ [
+  "^7th Form: (.+), (.+)$",
+  "第七式：$1，$2"
+ ],
+ [
+  "^8th Form: (.+), (.+)$",
+  "第八式：$1，$2"
+ ],
+ [
+  "^9th Form: (.+), (.+)$",
+  "第九式：$1，$2"
+ ],
+ [
+  "^10th Form: (.+), (.+)$",
+  "第十式：$1，$2"
+ ],
+ [
+  "^MERIDIANS OPEN · \\+(\\d+)% QI ON NEXT CIRCULATION$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^Meridians open · \\+(\\d+)% Qi on next circulation$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^MERIDIANS OPENED · \\+(\\d+)% QI ON NEXT CIRCULATION$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^Meridians opened · \\+(\\d+)% Qi on next circulation$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^MERIDIANS OPENED · \\+(\\d+)% Internal Energy on the next Qi Circulation\\.?$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^Meridians opened · \\+(\\d+)% Internal Energy on the next Qi Circulation\\.?$",
+  "经脉已通 · +$1% 内力（下次行气）"
+ ],
+ [
+  "^\\+(\\d+)% Internal Energy on the next Qi Circulation\\.?$",
+  "内力（下次行气）+$1%"
+ ],
+ [
+  "^1st Form: (.+), (.+)$",
+  "第一式：$1，$2"
+ ],
+ [
+  "^2nd Form: (.+), (.+)$",
+  "第二式：$1，$2"
+ ],
+ [
+  "^3rd Form: (.+), (.+)$",
+  "第三式：$1，$2"
+ ],
+ [
+  "^4th Form: (.+), (.+)$",
+  "第四式：$1，$2"
+ ],
+ [
+  "^5th Form: (.+), (.+)$",
+  "第五式：$1，$2"
+ ],
+ [
+  "^(.+)\\. (?:Show|See) what it does$",
+  "$1。查看效果"
+ ],
+ [
+  "^(.+)\\. Collapse$",
+  "$1。收起"
+ ],
+ [
+  "^Cultivation Technique: (.+)\\. See what it does$",
+  "心法：$1。查看效果"
+ ],
+ [
+  "^Qinggong: (.+)\\. See what it does$",
+  "轻功：$1。查看效果"
+ ],
+ [
+  "^Martial Art slot I: (.+)\\. See what it does$",
+  "武学栏位一：$1。查看效果"
+ ],
+ [
+  "^Martial Art slot II: (.+)\\. See what it does$",
+  "武学栏位二：$1。查看效果"
+ ],
+ [
+  "^Martial Art slot III: (.+)\\. See what it does$",
+  "武学栏位三：$1。查看效果"
+ ],
+ [
+  "^Fight (\\d+) · (.+) \\((won|next|locked)\\)$",
+  "第$1战 · $2（$3）"
+ ],
+ [
+  "^Mastery (\\d+) of (\\d+): what it gives$",
+  "熟练度 $1/$2：效果"
+ ],
+ [
+  "^M(\\d+)/(\\d+)$",
+  "熟练 $1/$2"
+ ],
+ [
+  "^M(\\d+) (\\+.+)$",
+  "熟练 $1 $2"
+ ],
+ [
+  "^M(\\d+) (×.+)$",
+  "熟练 $1 $2"
+ ],
+ [
+  "^M(\\d+) (\\d+%)$",
+  "熟练 $1 $2"
+ ],
+ [
+  "^(.+?) · [Tt]owards? (.+)$",
+  "$1 · 冲击$2"
+ ],
+ [
+  "^(.+?) — [Tt]owards? (.+)$",
+  "$1 — 冲击$2"
+ ],
+ [
+  "^Breakthrough! Ascended to (.+)\\.$",
+  "突破成功！已晋入$1。"
+ ],
+ [
+  "^(\\d+)h (\\d+)m (\\d+)s left$",
+  "剩余 $1 小时 $2 分 $3 秒"
+ ],
+ [
+  "^(\\d+)h (\\d+)m left$",
+  "剩余 $1 小时 $2 分"
+ ],
+ [
+  "^(\\d+)m (\\d+)s left$",
+  "剩余 $1 分 $2 秒"
+ ],
+ [
+  "^(\\d+)h left$",
+  "剩余 $1 小时"
+ ],
+ [
+  "^(\\d+)m left$",
+  "剩余 $1 分钟"
+ ],
+ [
+  "^(\\d+)s left$",
+  "剩余 $1 秒"
+ ],
+ [
+  "^(.+?) is ready in your inventory$",
+  "$1已在行囊中，可装备"
+ ],
+ [
+  "^(.+?) is ready\\s*(\\.\\.\\.|…|\\.)?$",
+  "$1已就绪"
+ ],
+ [
+  "^You are (.+?) — expect to lose; break through in the Closed Room first$",
+  "你现在是$1，硬拼多半要输；先去闭关室突破"
+ ],
+ [
+  "^You are (.+?) - expect to lose; break through in the Closed Room first$",
+  "你现在是$1，硬拼多半要输；先去闭关室突破"
+ ],
+ [
+  "^this art's XP raises it too \\(damage and Clash of all (.+) arts\\)\\.$",
+  "此武学所得经验也会提升它（影响所有$1类武学的伤害与交锋）。"
+ ],
+ [
+  "^(\\d+) letters? from the (.+)$",
+  "$1 封来自$2的信"
+ ],
+ [
+  "^LEARNED · MASTERY (\\d+)$",
+  "已学会 · 熟练 $1"
+ ],
+ [
+  "^Learned · Mastery (\\d+)$",
+  "已学会 · 熟练 $1"
+ ],
+ [
+  "^\\+(\\d+)% (.+)$",
+  "+$1% $2"
+ ],
+ [
+  "^Numbers at your M(\\d+)\\. Mastery raises the strength of every Form in the art \\(×([\\d.]+) today, ×([\\d.]+) at M(\\d+)\\)\\.$",
+  "数值按熟练度 $1 计。熟练度会提升此武学每一招的威力（今日 ×$2，熟练度 $4 时 ×$3）。"
+ ],
+ [
+  "^MEET (.+)$",
+  "拜见$1"
+ ],
+ [
+  "^Meet (.+)$",
+  "拜见$1"
+ ],
+ [
+  "^RETURN TO THE (.+)$",
+  "返回$1"
+ ],
+ [
+  "^Return to the (.+)$",
+  "返回$1"
+ ],
+ [
+  "^RETURN TO (.+)$",
+  "返回$1"
+ ],
+ [
+  "^Clash won takes (\\d+) more Stance$",
+  "交锋获胜额外削 $1 点架势"
+ ],
+ [
+  "^(\\d+) challengers? of your Realm$",
+  "$1 名同境界挑战者"
+ ],
+ [
+  "^(\\d+) challengers? ready$",
+  "$1 名挑战者待战"
+ ],
+ [
+  "^II$",
+  "二"
+ ],
+ [
+  "^III$",
+  "三"
+ ],
+ [
+  "^IV$",
+  "四"
+ ],
+ [
+  "^V$",
+  "五"
+ ],
+ [
+  "^Formation I · (.+)$",
+  "第一式 · $1"
+ ],
+ [
+  "^FORMATION I · (.+)$",
+  "第一式 · $1"
+ ],
+ [
+  "^Formation II · (.+)$",
+  "第二式 · $1"
+ ],
+ [
+  "^FORMATION II · (.+)$",
+  "第二式 · $1"
+ ],
+ [
+  "^Formation III · (.+)$",
+  "第三式 · $1"
+ ],
+ [
+  "^FORMATION III · (.+)$",
+  "第三式 · $1"
+ ],
+ [
+  "^Formation IV · (.+)$",
+  "第四式 · $1"
+ ],
+ [
+  "^FORMATION IV · (.+)$",
+  "第四式 · $1"
+ ],
+ [
+  "^Formation V · (.+)$",
+  "第五式 · $1"
+ ],
+ [
+  "^FORMATION V · (.+)$",
+  "第五式 · $1"
+ ],
+ [
+  "^招式 · chain up to (\\d+)$",
+  "招式 · 连招上限 $1"
+ ],
+ [
+  "^招式 · CHAIN UP TO (\\d+)$",
+  "招式 · 连招上限 $1"
+ ],
+ [
+  "^(.+?) · [Cc][Hh][Aa][Ii][Nn] [Uu][Pp] [Tt][Oo] (\\d+)$",
+  "$1 · 连招上限 $2"
+ ],
+ [
+  "^[Cc]hain up to (\\d+)$",
+  "连招上限 $1"
+ ],
+ [
+  "^CHAIN UP TO (\\d+)$",
+  "连招上限 $1"
+ ],
+ [
+  "^Formation I - (.+)$",
+  "第一式 - $1"
+ ],
+ [
+  "^Formation II - (.+)$",
+  "第二式 - $1"
+ ],
+ [
+  "^Formation III - (.+)$",
+  "第三式 - $1"
+ ],
+ [
+  "^Formation IV - (.+)$",
+  "第四式 - $1"
+ ],
+ [
+  "^Formation V - (.+)$",
+  "第五式 - $1"
+ ],
+ [
+  "^FORMATION I - (.+)$",
+  "第一式 - $1"
+ ],
+ [
+  "^FORMATION II - (.+)$",
+  "第二式 - $1"
+ ],
+ [
+  "^FORMATION III - (.+)$",
+  "第三式 - $1"
+ ],
+ [
+  "^FORMATION IV - (.+)$",
+  "第四式 - $1"
+ ],
+ [
+  "^FORMATION V - (.+)$",
+  "第五式 - $1"
+ ],
+ [
+  "^(\\d+)% to M(\\d+)$",
+  "熟练 $2 进度 $1%"
+ ],
+ [
+  "^(\\d+)% TO M(\\d+)$",
+  "熟练 $2 进度 $1%"
+ ],
+ [
+  "^FORMATION (I|II|III|IV|V) - ([A-Z]+)$",
+  "第$1式 - $2"
+ ],
+ [
+  "^FORMS · CHAIN UP TO (\\d+)$",
+  "招式 · 连招上限 $1"
+ ],
+ [
+  "^(.+) · (\\d+)% TO M(\\d+)$",
+  "$1 · 熟练 $3 进度 $2%"
+ ],
+ [
+  "^(\\d+)% TO M(\\d+)$",
+  "熟练 $2 进度 $1%"
+ ],
+ [
+  "^(\\d+) at M(\\d+)$",
+  "熟练 $2 时 $1"
+ ],
+ [
+  "^(\\d+)% at M(\\d+)$",
+  "熟练 $2 时 $1%"
+ ],
+ [
+  "^\\+(\\d+)% XP AGAINST A HIGHER REALM$",
+  "对更高境界 +$1% 经验"
+ ],
+ [
+  "^打坐: 真气 ×(\\d+) in Qi Circulation · ceiling of (\\d+) yrs of Internal Energy$",
+  "打坐：真气 ×$1 于行气 · 内力上限 $2 年"
+ ],
+ [
+  "^The next zone, event or Arena fight starts with (\\d+)% body\\. A defeat with this wound shatters it and incapacitates you for combat\\. Heals on its own in (\\d+)min at Infirmary Lv\\.(\\d+), (\\d+)s at Lv\\.(\\d+), or instantly with Recovery Elixir at the Infirmary\\.$",
+  "下一个区域、活动或比武开场时体魄只有 $1%。带着此伤落败，伤势会崩坏，使你无法再战。医馆 Lv.$3 时 $2 分钟自行愈合，Lv.$5 时 $4 秒，或在医馆用回元散立即恢复。"
+ ],
+ [
+  "^The next zone, event or Arena fight starts with (\\d+)% body\\. A defeat with this wound shatters it and incapacitates you for combat\\. Heals on its own in (.+?) at Infirmary Lv\\.(\\d+), (.+?) at Lv\\.(\\d+), or instantly with Recovery Elixir at the Infirmary\\.$",
+  "下一个区域、活动或比武开场时体魄只有 $1%。带着此伤落败，伤势会崩坏，使你无法再战。医馆 Lv.$3 时 $2 自行愈合，Lv.$5 时 $4，或在医馆用回元散立即恢复。"
+ ],
+ [
+  "^A defeat with this wound shatters it and incapacitates you for combat\\.$",
+  "带着此伤落败，伤势会崩坏，使你无法再战。"
+ ],
+ [
+  "^[Cc]hain ×(\\d+)$",
+  "连击 ×$1"
+ ],
+ [
+  "^CHAIN ×(\\d+)$",
+  "连击 ×$1"
+ ],
+ [
+  "^\\+(\\d+)% Internal Energy on the next Qi Circulation.*$",
+  "下次行气内力 +$1%，真气流转更稳，持续至下一次行气。"
+ ],
+ [
+  "^Acupuncture at the Infirmary.*$",
+  "在医馆针灸，或在一场战斗中耗尽全部真气。"
+ ],
+ [
+  "^Slot I · opens at (.+)$",
+  "栏位一 · $1 开放"
+ ],
+ [
+  "^Slot II · opens at (.+)$",
+  "栏位二 · $1 开放"
+ ],
+ [
+  "^Slot III · opens at (.+)$",
+  "栏位三 · $1 开放"
+ ],
+ [
+  "^Slot IV · opens at (.+)$",
+  "栏位四 · $1 开放"
+ ],
+ [
+  "^Deep in (\\d+) min, Shattered in (\\d+) min$",
+  "$1 分钟后转为深伤，$2 分钟后崩坏"
+ ],
+ [
+  "^Deep in (\\d+)m, Shattered in (\\d+)m$",
+  "$1 分钟后转为深伤，$2 分钟后崩坏"
+ ],
+ [
+  "^(\\d+) Breakthrough attempts?$",
+  "$1 次突破尝试"
+ ],
+ [
+  "^Milestones pay \\+(\\d+)% Gold$",
+  "里程碑奖励 +$1% 黄金"
+ ],
+ [
+  "^(\\d+)/(\\d+) slots$",
+  "$1/$2 栏位"
+ ],
+ [
+  "^Top (\\d+)%$",
+  "前 $1%"
+ ],
+ [
+  "^Jade Gate (.+)$",
+  "玉门$1"
+ ],
+ [
+  "^The snow lotus.*$",
+  "天山雪莲入汤：血肉筋骨焕然一新，可支撑四场演练。"
+ ],
+ [
+  "^A root older than any Sect.*$",
+  "比任何门派都古老的参根：一饮之下忘却疲乏，可支撑三场演练。"
+ ],
+ [
+  "^Tiger bone.*$",
+  "虎骨彻夜慢炖，酸痛的筋络迅速愈合，可支撑两场演练。"
+ ],
+ [
+  "^A hot herbal brew.*$",
+  "一碗热草药汤，松开紧绷的筋肉，可支撑一场演练。"
+ ],
+ [
+  "^h$",
+  "小时"
+ ],
+ [
+  "^m$",
+  "分"
+ ],
+ [
+  "^s$",
+  "秒"
+ ],
+ [
+  "^[Rr]un the drills at the (.+)$",
+  "去$1完成演练"
+ ],
+ [
+  "^[Cc]irculate Qi in the (.+)$",
+  "在$1行气"
+ ],
+ [
+  "^[Hh]eal at the (.+)$",
+  "去$1疗伤"
+ ],
+ [
+  "^[Bb]uy (.+) at the (.+)$",
+  "在$2购买$1"
+ ],
+ [
+  "^CLOSES IN (\\d+)h (\\d+)min$",
+  "剩余 $1 小时 $2 分"
+ ],
+ [
+  "^CLOSES IN (\\d+)h$",
+  "剩余 $1 小时"
+ ],
+ [
+  "^CLOSES IN (\\d+)m$",
+  "剩余 $1 分钟"
+ ],
+ [
+  "^(\\d+)h (\\d+)min$",
+  "$1 小时 $2 分"
+ ],
+ [
+  "^(\\d+)h (\\d+)m$",
+  "$1 小时 $2 分"
+ ],
+ [
+  "^Wound: (.+)$",
+  "伤势：$1"
+ ],
+ [
+  "^Wound (.+)$",
+  "伤势：$1"
+ ],
+ [
+  "^(\\d+) drills?$",
+  "$1 场演练"
+ ],
+ [
+  "^(\\d+) drills? ready$",
+  "$1 场演练"
+ ],
+ [
+  "^(\\d+) pills?$",
+  "$1 枚丹药"
+ ],
+ [
+  "^(\\d+) pills? ready$",
+  "$1 枚丹药"
+ ],
+ [
+  "^(\\d+) items?$",
+  "$1 件物品"
+ ],
+ [
+  "^(\\d+) masters?$",
+  "$1 位师父"
+ ],
+ [
+  "^(\\d+) fights?$",
+  "$1 场战斗"
+ ],
+ [
+  "^(\\d+) days?$",
+  "$1 天"
+ ],
+ [
+  "^Click to inspect (.+)$",
+  "点击查看$1"
+ ],
+ [
+  "^Tap to see (.+)$",
+  "点按查看$1"
+ ],
+ [
+  "^Seclusion up to (\\d+)h$",
+  "可闭关至 $1 小时"
+ ],
+ [
+  "^Seclusion up to (.+)$",
+  "可闭关至 $1"
+ ],
+ [
+  "^Drills · \\+1 every (\\d+)[Hh]$",
+  "演练 · 每 $1 小时 +1"
+ ],
+ [
+  "^Drills · \\+1 every (\\d+)[Hh] (\\d+)[Mm]$",
+  "演练 · 每 $1 小时 $2 分 +1"
+ ],
+ [
+  "^(\\d+)[Hh]$",
+  "$1 小时"
+ ],
+ [
+  "^(\\d+)[Mm]$",
+  "$1 分钟"
+ ],
+ [
+  "^Drills · \\+1 every (\\d+)h (\\d+)m$",
+  "演练 · 每 $1 小时 $2 分 +1"
+ ],
+ [
+  "^Drills · \\+1 every (\\d+)h$",
+  "演练 · 每 $1 小时 +1"
+ ],
+ [
+  "^Beat (\\d+)/(\\d+)$",
+  "第 $1/$2 拍"
+ ],
+ [
+  "^No drills ready: one returns every (.+)$",
+  "暂无演练可用：每 $1 恢复一场。"
+ ],
+ [
+  "^Drills · \\+1 every (.+)$",
+  "演练 · 每 $1 +1"
+ ],
+ [
+  "^THE (.+?) IS OPEN$",
+  "$1已开放"
+ ],
+ [
+  "^[Nn][Ee][Ww]: (.+)$",
+  "新：$1"
+ ],
+ [
+  "^[Dd][Rr][Ii][Ll][Ll][Ss] · \\+1 [Ee][Vv][Ee][Rr][Yy] (.+)$",
+  "演练 · 每 $1 +1"
+ ],
+ [
+  "^[Uu][Pp] [Tt][Oo] \\+(\\d+) [Xx][Pp] / [Dd][Rr][Ii][Ll][Ll]$",
+  "每次演练最多 +$1 经验"
+ ],
+ [
+  "^The (.+?) is open$",
+  "$1已开放"
+ ],
+ [
+  "^TRAIN IN THE ([A-Z ]+)$",
+  "在$1修炼"
+ ],
+ [
+  "^DRILLS · \\+1 EVERY (.+)$",
+  "演练 · 每 $1 +1"
+ ],
+ [
+  "^DRILLS? · \\+1 EVERY (.+)$",
+  "演练 · 每 $1 +1"
+ ],
+ [
+  "^UP TO \\+(\\d+) XP / DRILL$",
+  "每次演练最多 +$1 经验"
+ ],
+ [
+  "^(\\d+) · (\\d+) for (.+?) · cap (\\d+)$",
+  "$1 · $2 达$3 · 上限 $4"
+ ],
+ [
+  "^(\\d+) drills? ready$",
+  "$1 场演练"
+ ],
+ [
+  "^Combat XP only comes from fights: (\\d+) more for Combat Experience Lv ?(\\d+)\\.$",
+  "战意只由实战而来：还需 $1 点升到战意 Lv.$2"
+ ],
+ [
+  "^Combat XP only comes from fights:$",
+  "战意只由实战而来："
+ ],
+ [
+  "^(\\d+) more for Combat Experience Lv ?(\\d+)\\.?$",
+  "还需 $1 点升到战意 Lv.$2"
+ ],
+ [
+  "^more for Combat Experience Lv ?(\\d+)\\.?$",
+  "还需经验升到战意 Lv.$1"
+ ],
+ [
+  "^Seclusion opens at Closed Room Lv\\.(\\d+)\\.$",
+  "闭关在闭关室 Lv.$1 开放。"
+ ],
+ [
+  "^(.+?) opens at (.+?) Lv\\.(\\d+)\\.$",
+  "$1在$2 Lv.$3开放。"
+ ],
+ [
+  "^(\\d+) / (\\d+) fights$",
+  "$1 / $2 场"
+ ],
+ [
+  "^(\\d+) / (\\d+) yrs$",
+  "$1 / $2 年"
+ ],
+ [
+  "^(\\d+) yrs$",
+  "$1 年"
+ ],
+ [
+  "^(\\d+)min$",
+  "$1 分钟"
+ ],
+ [
+  "^(\\d+) min$",
+  "$1 分钟"
+ ],
+ [
+  "^Lv\\.(\\d+) · Acupuncture \\(1 max, every 4h\\) · Deep in (\\d+) min$",
+  "Lv.$1 · 针灸（上限 1 次，每 4 小时）· $2 分钟后深入"
+ ],
+ [
+  "^Seal of the (.+)$",
+  "$1之印"
+ ],
+ [
+  "^(.+) sect compound$",
+  "$1 门派驻地"
+ ],
+ [
+  "^Next: (.+)$",
+  "下一级：$1"
+ ],
+ [
+  "^Next step: (.+?)\\. (.+)$",
+  "下一步：$1。$2"
+ ],
+ [
+  "^(\\d+) variants · Official: (.+)$",
+  "$1 个版本 · 官方：$2"
+ ],
+ [
+  "^Win a fight landing (\\d+) Parries\\.$",
+  "以 $1 次招架赢下一战。"
+ ],
+ [
+  "^Open (.+?) fullscreen with slow motion$",
+  "全屏慢动作查看 $1"
+ ],
+ [
+  "^(\\d+) CP$",
+  "战力 $1"
+ ],
+ [
+  "^(\\d+) actions/s$",
+  "每秒 $1 次"
+ ],
+ [
+  "^(\\d+)/(\\d+) fights$",
+  "$1/$2 场战斗"
+ ],
+ [
+  "^\\+(\\d+)% against (Dodge|Parry)$",
+  "对$2 +$1%"
+ ],
+ [
+  "^([\\d.]+)% against (Dodge|Parry)$",
+  "对$2 $1%"
+ ],
+ [
+  "^([+\\-]?\\d+)% Qi on next Qi Circulation$",
+  "下次行气时真气 $1%"
+ ],
+ [
+  "^(\\d+) max, every (\\d+)h$",
+  "上限 $1 次，每 $2 小时"
+ ],
+ [
+  "^Every (.+)$",
+  "每 $1"
+ ],
+ [
+  "^(\\d+) / (\\d+)$",
+  "$1 / $2"
+ ],
+ [
+  "^Start: Fight (\\d+)$",
+  "开始：第 $1 战"
+ ],
+ [
+  "^(?:Acupuncture|针灸) \\((\\d+) max, every (\\d+)h\\)$",
+  "针灸（上限 $1 次，每 $2 小时）"
+ ],
+ [
+  "^Deep in (\\d+) min$",
+  "$1 分钟后深入"
+ ],
+ [
+  "^\\+(\\d+)% Increased attack speed$",
+  "攻速 +$1%"
+ ],
+ [
+  "^\\+(\\d+)% Attack$",
+  "攻击 +$1%"
+ ],
+ [
+  "^\\+(\\d+)% Defense$",
+  "防御 +$1%"
+ ],
+ [
+  "^Works: Sect → Lv\\.(\\d+)$",
+  "营造：门派 → Lv.$1"
+ ],
+ [
+  "^Level (\\d+)$",
+  "等级 $1"
+ ],
+ [
+  "^Qi Circulation · Seclusion$",
+  "行气 · 闭关"
+ ],
+ [
+  "^Swap (.+)$",
+  "更换 $1"
+ ],
+ [
+  "^On road · (.+)$",
+  "路上 · $1"
+ ],
+ [
+  "^Act (\\d+)$",
+  "第 $1 幕"
+ ],
+ [
+  "^Act (\\d+) · Zone (\\d+)$",
+  "第 $1 幕 · 区域 $2"
+ ],
+ [
+  "^Act (\\d+) · (.+)$",
+  "第 $1 幕 · $2"
+ ],
+ [
+  "^\\+(\\d+) XP · (\\d+) skills?$",
+  "+$1 经验 · $2 项武功"
+ ],
+ [
+  "^M(\\d+)$",
+  "熟练 $1"
+ ],
+ [
+  "^Lv (\\d+)$",
+  "等级 $1"
+ ],
+ [
+  "^\\+(\\d+) XP · (.+)$",
+  "+$1 经验 · $2"
+ ],
+ [
+  "^\\+(\\d+) XP$",
+  "+$1 经验"
+ ],
+ [
+  "^Incapacitated: no zone, event or Arena fights until the wound returns to Deep\\. Returns to Deep on its own in (\\d+)min at Infirmary Lv\\.(\\d+), (\\d+)min at Lv\\.(\\d+), or instantly with Recovery Elixir at the Infirmary\\.$",
+  "无法行动：伤势未回到「深伤」之前，不能出征、参加活动或比武。在医馆 Lv.$2 时 $1 分钟 / Lv.$4 时 $3 分钟自行回落，或在医馆用回元散立即恢复。"
+ ],
+ [
+  "^Incapacitated: no zone, event or Arena fights until the wound returns to Deep\\.$",
+  "无法行动：伤势未回到「深伤」之前不能出征、参加活动或比武。"
+ ],
+ [
+  "^Heal the wound at the Infirmary$",
+  "去医馆疗伤"
+ ],
+ [
+  "^Train in the (.+)$",
+  "在$1修炼"
+ ],
+ [
+  "^(\\d+) pills? ready to circulate$",
+  "有 $1 枚丹药可行气"
+ ],
+ [
+  "^(\\d+)h (\\d+)m$",
+  "$1 小时 $2 分"
+ ],
+ [
+  "^(\\d+)m (\\d+)s$",
+  "$1 分 $2 秒"
+ ],
+ [
+  "^(\\d+)h$",
+  "$1 小时"
+ ],
+ [
+  "^(\\d+)m$",
+  "$1 分钟"
+ ],
+ [
+  "^(\\d+)s$",
+  "$1 秒"
+ ],
+ [
+  "^(\\d+) items? stored$",
+  "存放 $1 件物品"
+ ],
+ [
+  "^(\\d+) pills? ready$",
+  "有 $1 枚丹药"
+ ],
+ [
+  "^(.+) \\(absorption (\\d+)%\\)$",
+  "$1（吸收 $2%）"
+ ],
+ [
+  "^(\\d+)% of Qi retained$",
+  "保留 $1% 真气"
+ ]
+]

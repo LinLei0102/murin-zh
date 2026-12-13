@@ -1,0 +1,5 @@
+A defeat (or draw) in a zone, event or Arena, a Qi Deviation or a failed breakthrough.||在区域、活动或比武中落败（或打平）、走火入魔，或突破失败。
+A Qi Deviation or a failed breakthrough.||走火入魔，或突破失败。
+a Qi Deviation||走火入魔
+a failed breakthrough||突破失败
+A defeat (or draw) in a zone, event or Arena||在区域、活动或比武中落败（或打平）

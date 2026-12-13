@@ -1,0 +1,9 @@
+Head KO||头部重创
+Torso KO||躯干重创
+Limb KO||肢体重创
+· Head KO||· 头部重创
+· Torso KO||· 躯干重创
+· Limb KO||· 肢体重创
+Head||头部
+Torso||躯干
+Limb||肢体

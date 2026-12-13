@@ -1,0 +1,7 @@
+Sword Mastery||剑法熟练
+Blade Mastery||刀法熟练
+Saber Mastery||刀法熟练
+Unarmed Mastery||徒手熟练
+Fist Mastery||拳法熟练
+Staff Mastery||棍法熟练
+Spear Mastery||枪法熟练

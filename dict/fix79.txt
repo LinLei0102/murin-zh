@@ -1,0 +1,5 @@
+Active||生效中
+ACTIVE||生效中
+active||生效中
+Inactive||未生效
+INACTIVE||未生效

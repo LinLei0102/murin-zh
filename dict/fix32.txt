@@ -1,0 +1,7 @@
+Click to inspect Character, Gear & Techniques||点击查看角色、装备与心法
+Character, Gear & Techniques||角色、装备与心法
+Tap to see what Mastery gives.||点按查看熟练度收益。
+Something went wrong!||出错了！
+Click to inspect||点击查看
+Click to open||点击打开
+Click to view||点击查看

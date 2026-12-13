@@ -1,0 +1,11 @@
+const fs=require('fs');
+const src=fs.readFileSync('site/assets/index-Cojd88qe.js','utf8');
+const BT=String.fromCharCode(96);
+const re=new RegExp('KE\\\\(\\'+BT+'([^\\'+BT+']{2,90})\\'+BT, 'g');
+const ke=new Set();
+let m; while((m=re.exec(src))) ke.add(m[1]);
+console.log('--- KE labels ('+ke.size+') ---');
+console.log([...ke].join('\n'));
+const i=src.indexOf('rD={');
+console.log('\n--- rD block ---');
+console.log(src.slice(i, i+800));

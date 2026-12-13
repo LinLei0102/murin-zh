@@ -1,0 +1,10 @@
+Hold||按住
+HOLD||按住
+Finish||完成
+FINISH||完成
+Continue||继续
+CONTINUE||继续
+Gain||获得
+GAIN||获得
+Nothing this time||这次没有收获
+The training Qi settles into the body...||修炼的真气缓缓沉入体内……

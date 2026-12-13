@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['MEET ELDER SEO','Meet Elder Seo','RETURN TO THE 门派','Return to the 门派','RETURN TO 门派']) console.log(JSON.stringify(trString(s))+'  <=  '+s);

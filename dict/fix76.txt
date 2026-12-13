@@ -1,0 +1,6 @@
+MERIDIANS OPEN||经脉已通
+Meridians open||经脉已通
+QI ON NEXT CIRCULATION||内力（下次行气）
+Qi on next circulation||内力（下次行气）
+% Qi on next circulation||% 内力（下次行气）
+% QI ON NEXT CIRCULATION||% 内力（下次行气）
