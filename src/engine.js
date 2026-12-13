@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.6.3
+// @version      2.6.4
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -633,38 +633,49 @@
     try { localStorage.setItem(LS_LATEST, JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
   }
 
-  function checkUpdate() {
-    if (!hintEnabled) return;
+  const updateStatus = { checked: false, latest: null, error: null, at: 0, shown: false };
+
+  function checkUpdate(opts) {
+    const force = !!(opts && opts.force);
+    updateStatus.checked = true;
+    updateStatus.at = Date.now();
+    if (!hintEnabled) { updateStatus.error = 'disabled'; return updateStatus; }
     // 10 分钟内查过就直接用缓存，避免每次刷新都发请求
     const cached = readLatestCache();
-    if (cached) {
-      if (cmpVer(cached, VERSION) > 0) showUpdateToast(cached);
-      return;
+    if (cached && !force) {
+      updateStatus.latest = cached;
+      if (cmpVer(cached, VERSION) > 0) { showUpdateToast(cached); updateStatus.shown = true; }
+      return updateStatus;
     }
     const url = 'https://scriptcat.org/api/v2/scripts/' + STORE_ID;
     const done = function (txt) {
       try {
         const j = JSON.parse(txt);
         const latest = j && j.data && j.data.script && j.data.script.version;
-        if (!latest) return;
+        if (!latest) { updateStatus.error = 'no-version'; return; }
+        updateStatus.latest = latest;
+        updateStatus.error = null;
         writeLatestCache(latest);
-        if (cmpVer(latest, VERSION) > 0) showUpdateToast(latest);
-      } catch (e) {}
+        if (cmpVer(latest, VERSION) > 0) { showUpdateToast(latest); updateStatus.shown = true; }
+      } catch (e) { updateStatus.error = 'parse: ' + e.message; }
     };
     try {
       if (typeof GM_xmlhttpRequest === 'function') {
         GM_xmlhttpRequest({
           method: 'GET', url: url, timeout: 8000,
           onload: function (r) { done(r.responseText); },
-          onerror: function () {}
+          onerror: function (e) { updateStatus.error = 'gm-xhr: ' + ((e && e.error) || 'network'); },
+          ontimeout: function () { updateStatus.error = 'gm-xhr: timeout'; }
         });
-        return;
+        return updateStatus;
       }
+      updateStatus.error = 'no-gm-xhr, try-fetch';
       fetch(url, { cache: 'no-store' })
         .then(function (r) { return r.text(); })
         .then(done)
-        .catch(function () {});
-    } catch (e) {}
+        .catch(function (e) { updateStatus.error = 'fetch: ' + e.message; });
+    } catch (e) { updateStatus.error = 'throw: ' + e.message; }
+    return updateStatus;
   }
 
   function refreshMenus() {
@@ -712,7 +723,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.6.3';
+  const VERSION = '2.6.4';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   window.__murinZH = {
@@ -721,7 +732,10 @@
     dict: DICT, terms: TERMS, templates: TPL_RAW, translate: trString,
     get lang() { return state.lang; }, setLang: setLang, toggle: function () { setLang(state.lang === 'zh' ? 'en' : 'zh'); },
     rescan: function () { walk(document.body); },
-    addSkip: addSkip, clearSkip: clearSkip, get skipList() { return Object.keys(SKIP_SET); }
+    addSkip: addSkip, clearSkip: clearSkip, get skipList() { return Object.keys(SKIP_SET); },
+    checkUpdate: function () { return checkUpdate({ force: true }); },
+    get updateStatus() { return updateStatus; },
+    get hintEnabled() { return hintEnabled; }
   };
 
   function boot() {
