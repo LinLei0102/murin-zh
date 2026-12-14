@@ -1,0 +1,7 @@
+Master||宗师
+MASTER||宗师
+Cultivation||心法
+Qinggong||轻功
+ranged||远程
+techniques||技艺
+fell before you||已在你面前倒下

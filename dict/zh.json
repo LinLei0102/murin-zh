@@ -34,7 +34,7 @@
  "Combat": "战斗",
  "Combat Experience": "战意",
  "Combat Sense": "战感",
- "Cultivation": "修为",
+ "Cultivation": "心法",
  "Techniques": "心法",
  "Technique ×1": "心法 ×1",
  "Gear": "装备",
@@ -82,7 +82,7 @@
  "Third Rate": "三流",
  "Second Rate": "二流",
  "First Rate": "一流",
- "Master": "绝顶",
+ "Master": "宗师",
  "Supreme Master": "超绝顶",
  "Grandmaster": "化境",
  "Profound": "玄境",
@@ -1898,5 +1898,11 @@
  "Semifinal": "半决赛",
  "SEMIFINAL": "半决赛",
  "Quarterfinal": "八强赛",
- "Peng": "彭"
+ "Peng": "彭",
+ "MASTER": "宗师",
+ "ranged": "远程",
+ "techniques": "技艺",
+ "fell before you": "已在你面前倒下",
+ "Martial Arts, Cultivation, Qinggong and ranged": "武学、心法、轻功与远程",
+ "Martial Arts, Cultivation, Qinggong and ranged arts": "武学、心法、轻功与远程"
 }

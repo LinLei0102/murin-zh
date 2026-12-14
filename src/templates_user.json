@@ -1,5 +1,9 @@
 [
  [
+  "^Learn (\\d+) techniques \\((.+?)\\)\\.$",
+  "习得 $1 门技艺（$2）。"
+ ],
+ [
   "^Leader, word of what you did at (.+?) came down the rivers before you did\\. The stone merchants pay tribute to whoever clears the road; I kept the Sect's share in Spirit Stones\\.$",
   "掌门，你在$1所为一事，沿江传得比你还快。石商们会向清路之人纳贡；门派那一份我已折成灵石存下。"
  ],

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.7
+// @version      2.9.8
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -270,8 +270,11 @@
     for (let u = 0; u < TPLS_USER.length; u++) {
       const mm = s.match(TPLS_USER[u][0]);
       // 捕获组必须像「名字」（短、无常见虚词），否则会把整句当门派名，只译掉后缀造成半译
-      const nameLike = mm && mm[1] && /^[A-Za-z][A-Za-z'’\- ]{0,39}$/.test(mm[1]) &&
-        !/\b(the|of|and|with|like|those|that|from|for|in|on|a|an)\b/i.test(mm[1]);
+      // 捕获组若是数字（如 "Learn 12 techniques …"），不用做「像名字」校验
+      const g1 = mm && mm[1];
+      const nameLike = !g1 || !/^[A-Za-z]/.test(g1) ||
+        (/^[A-Za-z][A-Za-z'’\- ]{0,39}$/.test(g1) &&
+         !/\b(the|of|and|with|like|those|that|from|for|in|on|a|an)\b/i.test(g1));
       if (nameLike) {
         let out = s.replace(TPLS_USER[u][0], TPLS_USER[u][1]);
         if (out !== s) {
@@ -763,7 +766,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.7';
+  const VERSION = '2.9.8';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {

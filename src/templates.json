@@ -1,5 +1,17 @@
 [
  [
+  "^The (.+?) fell before you\\. Breakthrough! Ascended to (.+?)\\.$",
+  "$1已在你面前倒下。突破成功！已晋入$2。"
+ ],
+ [
+  "^Learn (\\d+) techniques \\((.+?)\\)\\.$",
+  "习得 $1 门技艺（$2）。"
+ ],
+ [
+  "^Breakthrough! Ascended to (.+?)\\.$",
+  "突破成功！已晋入$1。"
+ ],
+ [
   "^(.+?) Run · (.+)$",
   "$1 行程 · $2"
  ],
