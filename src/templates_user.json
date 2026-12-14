@@ -1,5 +1,9 @@
 [
  [
+  "^A defeat \\(or draw\\) while already at a (.+?)\\.$",
+  "在已是「$1」的情况下落败（或打平）。"
+ ],
+ [
   "^I felt the change in your pulse before you told me: (.+?)\\. The elders of the neighboring sects sent Spirit Stones as a gift, which is how the Murim says [\"'“”](.+?)[\"'“”]\\.$",
   "还没等你开口，我先从你的脉象里听出来了：$1。邻近各派的宿老送来灵石作贺礼——这就是武林说「我们正看着你」的方式。"
  ],

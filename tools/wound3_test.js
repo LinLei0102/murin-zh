@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['A defeat (or draw) while already at a Deep wound.','A defeat (or draw) while already at a Shattered wound.','A defeat (or draw) while already at a Light wound.']) console.log((trString(s)||'MISS')+'  <=  '+s.slice(0,50));
