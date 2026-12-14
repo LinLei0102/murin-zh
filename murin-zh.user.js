@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.7.4
+// @version      2.7.5
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -91,8 +91,8 @@
   function normalizeKey(s) {
     return String(s)
       .replace(/[\u00a0\u2000-\u200b\u202f\u3000]/g, ' ')
-      .replace(/[\uff10-\uff19]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xfee0); })
-      .replace(/\uff05/g, '%')
+      // 全角 ASCII（含 （）：，％ 与全角数字）统一折成半角，避免「（黄）」与「(黄)」匹配不上
+      .replace(/[\uff01-\uff5e]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xfee0); })
       .replace(/[’‘']/g, "'")
       .replace(/["“”„]/g, "'")
       .replace(/[–—−]/g, '-')
@@ -732,7 +732,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.7.4';
+  const VERSION = '2.7.5';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {

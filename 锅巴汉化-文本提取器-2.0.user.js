@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         锅巴汉化 - 文本提取器（优化版）
 // @namespace    http://tampermonkey.net/
-// @version      2.0
+// @version      2.1
 // @description  提取网页未汉化文本；忽略数字/符号/表情/单字母；支持 Shadow DOM、无障碍属性、去重、导出。
 // @author       麦子、JAR、小蓝、好阳光的小锅巴（优化：Little Code Sauce）
 // @match        *://*/*
@@ -28,7 +28,12 @@
         if (typeof text !== 'string' || !text) return false;
         const t = clean(text);
         if (!t || t.length < 2) return false;
-        if (/[\u3400-\u9FFF\uF900-\uFAFF]/.test(t)) return false;
+        // 只有「几乎全中文」才算已汉化；中英混排（如 掌门…Yellow Rank（黄））仍要提取
+        const cjk = (t.match(/[\u3400-\u9FFF\uF900-\uFAFF]/g) || []).length;
+        if (cjk > 0) {
+            const latin = (t.match(/[A-Za-z]/g) || []).length;
+            if (cjk > latin * 3) return false;
+        }
         if (NUMERIC.test(t)) return false;
         if (t.replace(PUNCT, '').trim().length < 2) return false;
         const letters = t.replace(/[^A-Za-z]/g, '');
