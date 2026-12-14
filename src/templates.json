@@ -1,5 +1,9 @@
 [
  [
+  "^Max (.+)$",
+  "$1已满"
+ ],
+ [
   "^The (.+?) fell before you\\. Breakthrough! Ascended to (.+?)\\.$",
   "$1已在你面前倒下。突破成功！已晋入$2。"
  ],
