@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['Endure 8 exchanges in one fight against an enemy of a higher Realm.','Endure 12 exchanges in one fight against an enemy of a higher Realm']) console.log((trString(s)||'MISS')+'  <=  '+s);

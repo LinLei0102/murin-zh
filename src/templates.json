@@ -1,5 +1,9 @@
 [
  [
+  "^Endure (\\d+) exchanges in one fight against an enemy of a higher Realm\\.?$",
+  "在一场战斗中与更高境界的敌人交手 $1 回合。"
+ ],
+ [
   "^Base \\+(\\d+)% · Qi above the minimum \\+(\\d+)%$",
   "基础 +$1% · 超出最低值的真气 +$2%"
  ],
