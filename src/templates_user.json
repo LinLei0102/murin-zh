@@ -1,5 +1,9 @@
 [
  [
+  "^The gong rang three times and the stage fell silent: this week's Wulin Tournament has its owner\\. Let the whole Murim hear the name of (.+)\\.$",
+  "锣响三声，台上骤然寂静：本周武林大会已定其主。让整个武林听见$1的名字。"
+ ],
+ [
   "^(.+?) Sect$",
   "$1 门派"
  ],
