@@ -1,0 +1,2 @@
+const {trString}=require('../build/trtest.js');
+for(const s of ['Base +60% · Qi above the minimum +9%','Base +45% · Qi above the minimum +3%','Base +60%']) console.log((trString(s)||'MISS')+'  <=  '+s);
