@@ -1,5 +1,9 @@
 [
  [
+  "^I felt the change in your pulse before you told me: (.+?)\\. The elders of the neighboring sects sent Spirit Stones as a gift, which is how the Murim says [\"'“”](.+?)[\"'“”]\\.$",
+  "还没等你开口，我先从你的脉象里听出来了：$1。邻近各派的宿老送来灵石作贺礼——这就是武林说「我们正看着你」的方式。"
+ ],
+ [
   "^The gong rang three times and the stage fell silent: this week's Wulin Tournament has its owner\\. Let the whole Murim hear the name of (.+)\\.$",
   "锣响三声，台上骤然寂静：本周武林大会已定其主。让整个武林听见$1的名字。"
  ],
