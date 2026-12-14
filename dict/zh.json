@@ -1825,5 +1825,8 @@
  "Arts'": "武学",
  "Works in full once equipped; its tiers open with your Realm.": "装备后完全生效；其阶数随境界开放。",
  "Works in full once equipped": "装备后完全生效",
- "its tiers open with your Realm": "其阶数随境界开放"
+ "its tiers open with your Realm": "其阶数随境界开放",
+ "Technique": "心法",
+ "TECHNIQUE": "心法",
+ "technique": "心法"
 }
