@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.5
+// @version      2.9.6
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -375,8 +375,17 @@
     const rec = textStore.get(node);
 
     if (state.lang === 'zh') {
-      if (rec && rec.sig === DICT_SIG && rec.zh === cur) return;
-      const src = rec ? rec.orig : cur;      // 永远以原文重译，避免旧词典的残缺译文被固化
+      // 分三种情况：
+      // 1) 节点仍是我们写下的译文，且词典没变 → 什么都不做
+      // 2) 节点仍是我们写下的译文，但词典升级了 → 用当初的原文重算
+      // 3) 节点已被游戏改写（如状态从 STEADY 变成 WOUNDED）→ 当前内容就是新原文
+      let src;
+      if (rec && rec.zh === cur) {
+        if (rec.sig === DICT_SIG) return;
+        src = rec.orig;
+      } else {
+        src = cur;
+      }
       const t = trString(src);
       if (t === null) { if (rec) textStore.set(node, { orig: rec.orig, zh: rec.zh, sig: DICT_SIG }); return; }
       textStore.set(node, { orig: src, zh: t, sig: DICT_SIG });
@@ -753,7 +762,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.5';
+  const VERSION = '2.9.6';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
