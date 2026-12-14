@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.7.3
+// @version      2.7.4
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -43,8 +43,11 @@
   const LS_SKIP = 'murin-zh-skip';
   // 不译名单：把玩家自建名从这里挂进去，命中则原样保留（应对玩家名与 NPC 名撞车）
   let SKIP_SET = {};
+  // 内置白名单：这些是玩家/门派自建名，永远原样保留（用户仍可通过不译名单增补）
+  const NAME_WHITELIST = ['Murin', 'LinLei', 'Zankos', 'Zankas', 'Yu Lan Ge'];
   function loadSkip() {
     SKIP_SET = {};
+    for (let i = 0; i < NAME_WHITELIST.length; i++) SKIP_SET[NAME_WHITELIST[i]] = 1;
     try {
       const raw = localStorage.getItem(LS_SKIP);
       if (raw) {
@@ -729,7 +732,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.7.3';
+  const VERSION = '2.7.4';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
