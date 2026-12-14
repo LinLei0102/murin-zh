@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.7.5
+// @version      2.7.6
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -208,6 +208,15 @@
       const t0 = trString(lead[2]);
       if (t0) return lead[1] + ' ' + t0;
     }
+    // 括号里夹一个汉字段位字（如 "Yellow Rank（黃）"）时，去掉这个装饰再试一次
+    if (/[\u3400-\u9fff][）)]|[（(][\u3400-\u9fff]/.test(s)) {
+      const bare = s.replace(/\s*[（(]\s*[\u3400-\u9fff]\s*[）)]/g, '').trim();
+      if (bare && bare !== s) {
+        const t0 = trCore(bare);
+        if (t0) return t0;
+      }
+    }
+
     if (Object.prototype.hasOwnProperty.call(DICT, s)) return DICT[s];
     // 归一化兜底：全角/半角、连字符、不间断空格、零宽字符等细微差异也能命中
     const norm = normalizeKey(s);
@@ -732,7 +741,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.7.5';
+  const VERSION = '2.7.6';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {

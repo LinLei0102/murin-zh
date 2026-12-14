@@ -1,0 +1,3 @@
+const {trString}=require('../build/trtest.js');
+const base='Leader, the ranking week has closed and your name finished in Yellow Rank %s. The Murim pays those who hold their position: here is your share. The ladder goes on, and next week has already begun.';
+for(const g of ['(黄)','（黄）','(黃)','（黃）','']) { const s=base.replace('%s',g).replace('Yellow Rank .','Yellow Rank.'); console.log((trString(s)||'MISS').slice(0,26), '<-', JSON.stringify(g)); }
