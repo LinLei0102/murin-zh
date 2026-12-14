@@ -1,0 +1,6 @@
+Minor||小派
+Minor sect||小派
+Restored||已恢复
+(Restored)||（已恢复）
+Pills yield||丹药产出
+Acupuncture||针灸
