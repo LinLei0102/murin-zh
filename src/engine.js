@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.2
+// @version      2.9.3
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -370,6 +370,8 @@
     }
     const cur = node.nodeValue;
     if (cur === null || cur === undefined) return;
+    // 单个汉字是游戏自带的图标字（稳/幻/傷…），绝对不能改写，否则会把动态状态钉死
+    if (/^[\u3400-\u9fff]$/.test(cur.trim())) return;
     const rec = textStore.get(node);
 
     if (state.lang === 'zh') {
@@ -751,7 +753,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.2';
+  const VERSION = '2.9.3';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
