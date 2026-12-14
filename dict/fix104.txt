@@ -1,0 +1,4 @@
+Strength||力量
+STRENGTH||力量
+Performs with Strength||依力量
+Performs with||依

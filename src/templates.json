@@ -1,5 +1,21 @@
 [
  [
+  "^([\\u4e00-\\u9fff]) [A-Za-z]+ · PERFORMS WITH STRENGTH (\\d+)/(\\d+)$",
+  "$1 · 依力量 $2/$3 发挥"
+ ],
+ [
+  "^([\\u4e00-\\u9fff]) [A-Za-z]+ · [Pp]erforms with Strength (\\d+)/(\\d+)$",
+  "$1 · 依力量 $2/$3 发挥"
+ ],
+ [
+  "^Performs with Strength (\\d+)/(\\d+)$",
+  "依力量 $1/$2 发挥"
+ ],
+ [
+  "^PERFORMS WITH STRENGTH (\\d+)/(\\d+)$",
+  "依力量 $1/$2 发挥"
+ ],
+ [
   "^Lv\\.(\\d+) \\(Restored\\)$",
   "Lv.$1（已恢复）"
  ],

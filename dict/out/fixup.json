@@ -1067,5 +1067,9 @@
  "Minor sect": "小派",
  "Restored": "已恢复",
  "(Restored)": "（已恢复）",
- "Acupuncture": "针灸"
+ "Acupuncture": "针灸",
+ "Strength": "力量",
+ "STRENGTH": "力量",
+ "Performs with Strength": "依力量",
+ "Performs with": "依"
 }
