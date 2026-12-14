@@ -1,5 +1,17 @@
 [
  [
+  "^The (.+?) won: your reflection knew every strike before you did\\.$",
+  "$1取胜：你的倒影比你先知道每一击。"
+ ],
+ [
+  "^[−\\-]([\\d.]+) yrs of Qi\\.?$",
+  "失去 $1 年真气。"
+ ],
+ [
+  "^(.+?) Qi Deviation: (.+?)\\.$",
+  "$1：$2。"
+ ],
+ [
   "^(\\d+)d (\\d+)h$",
   "$1 天 $2 小时"
  ],

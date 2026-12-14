@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.12
+// @version      2.9.13
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -210,12 +210,6 @@
       const t0 = trString(lead[2]);
       if (t0) return lead[1] + ' ' + t0;
     }
-    // 末尾句点常导致整串匹配失败：去掉句点再试（中文句末由 finish() 补全角）
-    if (/\.$/.test(s) && s.length > 3) {
-      const t1 = trCore(s.slice(0, -1));
-      if (t1) return t1;
-    }
-
     // 括号里夹一个汉字段位字（如 "Yellow Rank（黃）"）时，去掉这个装饰再试一次
     if (/[\u3400-\u9fff][）)]|[（(][\u3400-\u9fff]/.test(s)) {
       const bare = s.replace(/\s*[（(]\s*[\u3400-\u9fff]\s*[）)]/g, '').trim();
@@ -296,6 +290,12 @@
     }
     const mixed = mixedPass(s);
     if (mixed !== s) { const ok = accept(mixed, s); if (ok) return ok; }
+
+    // 末尾句点常导致整串匹配失败：放到最后再试（否则会抢在模板前面给出半译）。
+    if (/\.$/.test(s) && s.length > 3) {
+      const t1 = trCore(s.slice(0, -1));
+      if (t1) return t1;
+    }
     return finish(s, s);
   }
   /* TR-END */
@@ -766,7 +766,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.12';
+  const VERSION = '2.9.13';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
