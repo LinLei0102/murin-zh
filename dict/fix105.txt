@@ -1,0 +1,23 @@
+STAGGERING||踉跄
+Staggering||踉跄
+staggering||踉跄
+STAGGERED||踉跄
+Staggered||踉跄
+STUNNED||眩晕
+Stunned||眩晕
+ILLUSION||幻惑
+Illusion||幻惑
+BURNING||灼烧
+Burning||灼烧
+BLEEDING||流血
+Bleeding||流血
+POISONED||中毒
+Poisoned||中毒
+WEAKENED||虚弱
+Weakened||虚弱
+SLOWED||迟缓
+Slowed||迟缓
+FROZEN||冰冻
+Frozen||冰冻
+The Ferrymaster||渡主
+Ferrymaster||渡主
