@@ -41,7 +41,7 @@
  "Equipment": "装备",
  "Headwear": "头饰",
  "Robe": "长袍",
- "Boots": "靴子",
+ "Boots": "靴",
  "Amulet": "护符",
  "Ring": "戒指",
  "Weapon": "兵器",
@@ -437,7 +437,7 @@
  "Round 1: Emei": "第一轮：峨眉",
  "Round 2: Peng": "第二轮：彭家",
  "Sea Dragon Wake": "海龙惊涛",
- "Sect Silk Robe": "门派丝袍",
+ "Sect Silk Robe": "门派丝绸长袍",
  "Semifinal: Namgung Ha-rin": "半决赛：南宫夏琳",
  "Seven Snake Duelist": "七蛇斗客",
  "Seven Snake Sword": "七蛇剑",
@@ -1914,5 +1914,14 @@
  "Resets": "重置",
  "resets": "重置",
  "yrs of Qi": "年真气",
- "your reflection knew every strike before you did": "你的倒影比你先知道每一击"
+ "your reflection knew every strike before you did": "你的倒影比你先知道每一击",
+ "Crown": "冠",
+ "Vest": "背心",
+ "Gloves": "手套",
+ "Coat": "袍",
+ "Silk": "丝绸",
+ "Demonic Crown": "天魔冠",
+ "FULL TODAY": "今日已满",
+ "Full today": "今日已满",
+ "Full Today": "今日已满"
 }

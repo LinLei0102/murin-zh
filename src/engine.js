@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.14
+// @version      2.9.15
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -284,17 +284,19 @@
       }
     }
 
-    if (s.indexOf('${') === -1) {
-      const ok = finish(s.replace(TERM_RE, function (m) { return TERMS[m] || m; }), s);
-      if (ok) return ok;
-    }
-    const mixed = mixedPass(s);
-    if (mixed !== s) { const ok = accept(mixed, s); if (ok) return ok; }
-
-    // 末尾句点常导致整串匹配失败：放到最后再试（否则会抢在模板前面给出半译）。
+    // 末尾句点回退（放在模板/整句匹配之后、逐词替换之前，避免被逐词替换抢先给出半译）
     if (/\.$/.test(s) && s.length > 3) {
       const t1 = trCore(s.slice(0, -1));
       if (t1) return t1;
+    }
+
+    // 中英混排先处理：把 CJK 之间的 ASCII 片段整体送去翻译，避免被逐词替换拆碎
+    const mixed = mixedPass(s);
+    if (mixed !== s) { const ok = accept(mixed, s); if (ok) return ok; }
+
+    if (s.indexOf('${') === -1) {
+      const ok = finish(s.replace(TERM_RE, function (m) { return TERMS[m] || m; }), s);
+      if (ok) return ok;
     }
     return finish(s, s);
   }
@@ -784,7 +786,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.14';
+  const VERSION = '2.9.15';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
