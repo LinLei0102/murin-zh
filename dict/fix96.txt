@@ -1,0 +1,16 @@
+Heavenly Snow Lotus||天山雪莲
+Thousand-Year Ginseng||千年人参
+Tiger Bone||虎骨
+Herbal||药草
+Lesser||下品
+Elixir||灵药
+River-Guard||江卫
+River-Guard Coat||江卫袍
+Ferry River-Guard||渡口江卫
+tiers||阶
+Tiers||阶
+TIERS||阶
+Arts'||武学
+Works in full once equipped; its tiers open with your Realm.||装备后完全生效；其阶数随境界开放。
+Works in full once equipped||装备后完全生效
+its tiers open with your Realm||其阶数随境界开放

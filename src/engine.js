@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.7.6
+// @version      2.8.0
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -36,7 +36,7 @@
 
   const termKeys = Object.keys(TERMS).sort(function (a, b) { return b.length - a.length; });
   const escapeRe = function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
-  const TERM_RE = new RegExp('\\b(' + termKeys.map(escapeRe).join('|') + ')\\b', 'g');
+  const TERM_RE = new RegExp('(?<![A-Za-z-])(' + termKeys.map(escapeRe).join('|') + ')(?![A-Za-z-])', 'g');
 
   let DICT_SIG = 'v0';   // 词典版本戳（在 VERSION 定义后初始化）
   const LS_KEY = 'murin-zh-lang';
@@ -153,7 +153,8 @@
     });
     keys.sort(function (a, b) { return b.length - a.length; });
     const esc = keys.map(function (k) { return k.replace(/[.*+?^?${}()|[\]\\]/g, '\\$&'); });
-    PHRASE_RE = new RegExp('\\b(' + esc.join('|') + ')\\b', 'gi');
+    // 用「前后不是字母或连字符」替代 \b：避免把 River-Guard 里的 Guard 单独换掉
+    PHRASE_RE = new RegExp('(?<![A-Za-z-])(' + esc.join('|') + ')(?![A-Za-z-])', 'gi');
   }
   function phrasePass(s) {
     if (!NORM_DICT) buildNormDict();
@@ -208,6 +209,12 @@
       const t0 = trString(lead[2]);
       if (t0) return lead[1] + ' ' + t0;
     }
+    // 末尾句点常导致整串匹配失败：去掉句点再试（中文句末由 finish() 补全角）
+    if (/\.$/.test(s) && s.length > 3) {
+      const t1 = trCore(s.slice(0, -1));
+      if (t1) return t1;
+    }
+
     // 括号里夹一个汉字段位字（如 "Yellow Rank（黃）"）时，去掉这个装饰再试一次
     if (/[\u3400-\u9fff][）)]|[（(][\u3400-\u9fff]/.test(s)) {
       const bare = s.replace(/\s*[（(]\s*[\u3400-\u9fff]\s*[）)]/g, '').trim();
@@ -261,7 +268,10 @@
 
     for (let u = 0; u < TPLS_USER.length; u++) {
       const mm = s.match(TPLS_USER[u][0]);
-      if (mm) {
+      // 捕获组必须像「名字」（短、无常见虚词），否则会把整句当门派名，只译掉后缀造成半译
+      const nameLike = mm && mm[1] && /^[A-Za-z][A-Za-z'’\- ]{0,39}$/.test(mm[1]) &&
+        !/\b(the|of|and|with|like|those|that|from|for|in|on|a|an)\b/i.test(mm[1]);
+      if (nameLike) {
         let out = s.replace(TPLS_USER[u][0], TPLS_USER[u][1]);
         if (out !== s) {
           // 捕获到的名字若本身可译（如门派名 Emei），替换掉；玩家自建名译不出来则原样保留
@@ -741,7 +751,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.7.6';
+  const VERSION = '2.8.0';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
