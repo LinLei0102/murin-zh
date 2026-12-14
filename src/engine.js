@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         武林世界 Online 汉化（Murin World Online）
 // @namespace    https://murin-production.up.railway.app/
-// @version      2.9.13
+// @version      2.9.14
 // @description  Murin World Online 简体中文汉化：运行时覆盖层，默认中文，可在界面内切回英文对照原文
 // @author       YG
 // @match        https://murin-production.up.railway.app/*
@@ -731,6 +731,9 @@
     addMenu('重新扫描当前界面（补翻新出现的内容）', function () {
       walk(document.body || document.documentElement);
     });
+    addMenu('强制重译当前界面（清空翻译缓存后重算）', function () {
+      forceRetranslate();
+    });
     addMenu('把某个名字加入「不译名单」（玩家名与 NPC 撞车时用）', function () {
       const name = (typeof prompt === 'function') ? prompt('输入要原样保留的名字（例如你自己的角色名或门派名）：') : null;
       if (name) {
@@ -748,6 +751,21 @@
       refreshMenus();
     });
   }
+  // 清掉「已翻译过」的记录并整体重算：用于修复早期版本留下的半译/冻结文本
+  function forceRetranslate() {
+    try {
+      const root = document.body || document.documentElement;
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+      let n;
+      while ((n = w.nextNode())) {
+        const rec = textStore.get(n);
+        if (rec && rec.zh === n.nodeValue && rec.orig) n.nodeValue = rec.orig;  // 先还原成原文
+      }
+      textStore.clear && textStore.clear();
+      walk(root);
+    } catch (e) {}
+  }
+
   function bindHotkey() {
     document.addEventListener('keydown', function (e) {
       if (!e.altKey || e.ctrlKey || e.metaKey) return;
@@ -766,7 +784,7 @@
   try { saved = localStorage.getItem(LS_KEY) || 'zh'; } catch (e) {}
   state.lang = saved === 'en' ? 'en' : 'zh';
 
-  const VERSION = '2.9.13';
+  const VERSION = '2.9.14';
   DICT_SIG = VERSION + ':' + Object.keys(DICT).length;
   const BOOT_AT = (typeof performance !== 'undefined' && performance.now) ? Math.round(performance.now()) : -1;
   const API = {
@@ -777,6 +795,7 @@
     rescan: function () { walk(document.body); },
     addSkip: addSkip, clearSkip: clearSkip, get skipList() { return Object.keys(SKIP_SET); },
     checkUpdate: function () { return checkUpdate({ force: true }); },
+    forceRetranslate: forceRetranslate,
     get updateStatus() { return updateStatus; },
     get hintEnabled() { return hintEnabled; }
   };
