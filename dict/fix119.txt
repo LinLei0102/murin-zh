@@ -1,0 +1,9 @@
+Log||战报
+LOG||战报
+log||战报
+Lost||败
+LOST||败
+lost||败
+Held||守住
+HELD||守住
+held||守住
