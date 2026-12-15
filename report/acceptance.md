@@ -178,6 +178,7 @@ Edge + Playwright 注入成品油猴脚本，遍历设置面板、信鸽、驻�
 | 清单第二批（18 条） | `Grade`、`In slot I`、`Mastery rises by using the art in fights.`、`OK` | 品阶 / 位于栏位一 / 熟练度通过战斗中使用该武学提升。/ 确定（其余 14 条是符号、单字母、数字，不该翻） |
 | 提取器优化（外部工具） | 原脚本把 `·`、`×`、`→`、`▴`、`✕`、`I`、`M`、`11.6k` 也报成「未汉化」 | 交付 `锅巴汉化-文本提取器-2.0.user.js`：表情/箭头/几何符号/零宽字符清洗、纯数字与单字母过滤、要求 ≥2 拉丁字母且含元音、去重归一化；实测页面上 84 条清单过滤到 50 条真实文案、18 条过滤到 5 条 |
 | 批量清单（84 条） | 招式 \`1st Form: Cadet's Thrust, Combo\`、关卡 \`Fight 1 · Bandit on the road (won)\`、熟练 \`M10 +14%\`/\`M1/12\`/\`Mastery 1 of 12: what it gives\`、无障碍 \`X. Show what it does\`/\`.Collapse\`、\`-piece\`、\`/s\`、\`Loading\` | 一次清零：补 60 条词条（招式名/招式类型/武学名/关卡名/状态）+ 18 条模板（序数式、\`. Show what it does\`、栏位/心法/轻功前缀、Fight 行、M 值行）。复扫 84 → 剩 26 条全是数字、符号、玩家名 |
+| 体魄评分突破门槛 | `131 · 137 for Profound`（bundle 内 `eA()` 拼接：`${t} · ${minBodyScore} for ${realm.label}${cap}`） | `131 · 晋升玄境需 137`；带上限时 `… · 上限 N`；无突破目标时 `131 / No cap` → `131 / 无上限`。新增 2 条带数字捕获的模板 + 1 条词典 `No cap` |
 | **索引懒初始化导致兜底失效**（根因） | `NORM_DICT`/`LC_DICT` 只在 `phrasePass` 里才构建，而三次兜底查找发生在它之前 → 引号差异、NBSP、全角、大小写这类兜底**在首次翻译时全部失效**；这就是「词典里明明有、界面上却不翻」反复出现的原因 | 在 `trCore` 入口就 `buildNormDict()`（同时建好归一化与小写索引）；并把引号统一（`' " “ ” ’ ‘` 一律归一为 `'`），解决 `says "we are watching"` 与 `says 'we are watching'` 不匹配 |
 | 新邮件（突破到二流） | `Second Rate: the Dantian rose` + 正文（服务端下发） | 二流：丹田已开 / 还没等你开口，我先从你的脉象里听出来了：二流。邻近各派的宿老送来灵石作贺礼——这就是武林说「我们正看着你」的方式。 |
 | 闭关按钮目标 | `Closed-Door Meditation · toward Second Rate`（拆段时是 `Closed-Door Meditation · toward`） | 闭关打坐 · 冲击二流；`toward` 作片段词条（→冲击），境界名走词典，拆段也能拼回 |
@@ -284,7 +285,7 @@ python tools/crawl3.py                              # 真浏览器 62 屏残留�
 
 ## 8. 交付物
 
-- `murin-zh.user.js`：油猴脚本 v2.6.1（约 158 KB，1764 条词典内联，已上架 ScriptCat，脚本 ID 9615）
+- `murin-zh.user.js`：油猴脚本 v2.9.21（约 178 KB，1943 条词典内联，已上架 ScriptCat，脚本 ID 9615）
 - `锅巴汉化-文本提取器-2.0.user.js`：抓漏翻用的文本提取器（已过滤符号/数字/表情）
 - `dict/zh.json`、`dict/in`、`dict/out`、`dict/fix*.txt`：词典与来源
 - `site/`、`MIRROR.md5`：游戏全量镜像与清单

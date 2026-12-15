@@ -30,7 +30,7 @@
 **方式三**：手动粘贴完整脚本（见下）（油猴脚本）
 
 1. 浏览器安装 Tampermonkey（脚本管理器）。
-2. 打开 Tampermonkey 面板 → **添加新脚本** → 清空模板 → 粘贴 `murin-zh.user.js` 全文 → 保存（当前版本 **v2.6.1**）。
+2. 打开 Tampermonkey 面板 → **添加新脚本** → 清空模板 → 粘贴 `murin-zh.user.js` 全文 → 保存（当前版本 **v2.9.21**）。
    - 更新已有安装：把新版全文覆盖旧脚本后保存，再对游戏页 **Ctrl+Shift+R** 硬刷新；只刷新页面而脚本没重存，仍会跑旧版本。
 3. 打开 <https://murin-production.up.railway.app/>，界面默认即为中文。
 4. 切回英文对照：点浏览器工具栏的 **Tampermonkey 图标 → 武林世界 Online 汉化 → 语言：中文 ✓ → 切换为 English**（菜单项会显示当前语言）。再点一次回到中文。
